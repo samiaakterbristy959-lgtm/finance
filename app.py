@@ -71,3 +71,45 @@ fig3 = px.bar(avg_fmb_ratings, x='Average Score', y='Behaviour Component', orien
              title="Average Score per Behaviour Category (Scale 1-5)",
              color='Average Score', color_continuous_scale='Bluered_r')
 st.plotly_chart(fig3, use_container_width=True)
+st.markdown("---")
+st.subheader("Additional Financial Behaviour Analysis")
+
+col_a, col_b = st.columns(2)
+
+# গ্রাফ ৪: Study Year অনুযায়ী গড় FMB Score
+with col_a:
+    year_avg = filtered_df.groupby("Study_Year", as_index=False)["FMB_Mean_Score"].mean()
+    fig4 = px.bar(
+        year_avg,
+        x="Study_Year",
+        y="FMB_Mean_Score",
+        color="Study_Year",
+        title="Average FMB Score by Study Year",
+        text_auto=".2f"
+    )
+    st.plotly_chart(fig4, use_container_width=True)
+
+# গ্রাফ ৫: Monthly Allowance অনুযায়ী FMB Level বণ্টন
+with col_b:
+    fig5 = px.histogram(
+        filtered_df,
+        x="Monthly_Allowance",
+        color="FMB_Level",
+        barmode="group",
+        title="FMB Level Distribution by Monthly Allowance"
+    )
+    st.plotly_chart(fig5, use_container_width=True)
+
+# গ্রাফ ৬: Income Source অনুযায়ী গড় টোটাল স্কোর
+income_avg = filtered_df.groupby("Income_Source", as_index=False)["FMB_Total_Score"].mean().sort_values("FMB_Total_Score")
+fig6 = px.bar(
+    income_avg,
+    x="FMB_Total_Score",
+    y="Income_Source",
+    orientation="h",
+    title="Average Total FMB Score by Income Source",
+    text_auto=".1f",
+    color="FMB_Total_Score",
+    color_continuous_scale="Teal"
+)
+st.plotly_chart(fig6, use_container_width=True)
