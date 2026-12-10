@@ -1,0 +1,801 @@
+Respondent_ID,Gender,Age,Study_Year,Monthly_Allowance,Income_Source,FMB1_Budgeting,FMB2_Tracking_Expenses,FMB3_Needs_Before_Wants,FMB4_Regular_Saving,FMB5_Emergency_Savings,FMB6_Avoid_Impulse_Buying,FMB7_Compare_Prices,FMB8_Pay_Dues_On_Time,FMB9_Financial_Goals,FMB10_Control_Daily_Spending,FMB_Total_Score,FMB_Mean_Score,FMB_Level
+R001,Female,23,2nd Year,"Tk 5,001–8,000",Family,5,4,3,3,3,3,5,5,4,4,39,3.9,High
+R002,Female,22,4th Year,"Tk 5,001–8,000",Family,3,5,3,3,3,3,5,3,4,3,35,3.5,Moderate
+R003,Male,18,1st Year,"Tk 8,001–12,000",Family,3,4,4,3,1,4,3,3,4,2,31,3.1,Moderate
+R004,Male,24,3rd Year,"Below Tk 3,000",Family,3,1,3,1,2,1,3,1,1,2,18,1.8,Low
+R005,Female,20,3rd Year,"Tk 8,001–12,000",Family,2,2,3,1,2,1,2,3,2,2,20,2.0,Low
+R006,Female,22,2nd Year,"Above Tk 12,000",Scholarship,3,1,2,3,3,2,3,2,3,4,26,2.6,Moderate
+R007,Male,23,3rd Year,"Tk 5,001–8,000",Family,3,4,3,4,2,3,4,3,4,2,32,3.2,Moderate
+R008,Female,21,3rd Year,"Tk 8,001–12,000",Family,3,1,4,1,3,3,3,3,2,3,26,2.6,Moderate
+R009,Male,19,3rd Year,"Tk 3,000–5,000",Family + part-time job,5,2,3,5,2,4,4,4,3,5,37,3.7,High
+R010,Female,22,1st Year,"Tk 8,001–12,000",Family,3,3,4,3,4,1,5,4,3,4,34,3.4,Moderate
+R011,Female,20,2nd Year,"Below Tk 3,000",Family,4,3,2,3,4,4,3,5,4,5,37,3.7,High
+R012,Female,20,4th Year,"Tk 8,001–12,000",Family,4,4,3,4,3,2,3,4,5,2,34,3.4,Moderate
+R013,Female,21,3rd Year,"Tk 3,000–5,000",Family,5,5,3,5,3,4,5,2,4,5,41,4.1,High
+R014,Male,22,4th Year,"Tk 3,000–5,000",Family,4,5,4,2,1,5,4,5,4,2,36,3.6,Moderate
+R015,Female,18,4th Year,"Below Tk 3,000",Family,4,5,5,4,5,5,5,5,5,2,45,4.5,High
+R016,Prefer not to say,18,2nd Year,"Tk 3,000–5,000",Family,2,4,4,3,3,4,3,4,3,2,32,3.2,Moderate
+R017,Female,22,1st Year,"Tk 3,000–5,000",Other,2,4,4,3,4,4,4,4,5,5,39,3.9,High
+R018,Male,20,1st Year,"Below Tk 3,000",Family,5,5,4,4,3,2,2,2,3,4,34,3.4,Moderate
+R019,Male,23,3rd Year,"Tk 8,001–12,000",Scholarship,5,4,5,4,2,4,5,4,4,5,42,4.2,High
+R020,Female,24,3rd Year,"Below Tk 3,000",Family,2,5,2,4,4,4,3,5,4,4,37,3.7,High
+R021,Male,22,2nd Year,"Tk 5,001–8,000",Family + part-time job,4,3,4,2,2,2,3,4,2,2,28,2.8,Moderate
+R022,Male,21,3rd Year,"Below Tk 3,000",Family,3,5,5,4,3,4,3,5,5,4,41,4.1,High
+R023,Prefer not to say,21,2nd Year,"Tk 3,000–5,000",Family,5,2,5,4,4,4,5,4,2,2,37,3.7,High
+R024,Female,22,1st Year,"Tk 5,001–8,000",Family,3,3,5,3,2,3,3,4,4,3,33,3.3,Moderate
+R025,Female,19,4th Year,"Below Tk 3,000",Family,4,3,4,4,2,3,3,4,5,5,37,3.7,High
+R026,Male,23,1st Year,"Tk 3,000–5,000",Scholarship,3,4,3,4,3,1,3,3,2,2,28,2.8,Moderate
+R027,Male,21,1st Year,"Tk 5,001–8,000",Scholarship,2,3,4,2,2,2,3,4,2,2,26,2.6,Moderate
+R028,Prefer not to say,23,2nd Year,"Tk 8,001–12,000",Scholarship,4,4,5,5,1,3,5,4,3,5,39,3.9,High
+R029,Male,21,4th Year,"Tk 5,001–8,000",Family,5,4,4,5,3,4,3,4,2,2,36,3.6,Moderate
+R030,Male,21,2nd Year,"Tk 5,001–8,000",Family,2,3,3,3,4,1,3,3,4,4,30,3.0,Moderate
+R031,Male,21,1st Year,"Above Tk 12,000",Family,2,2,3,2,1,3,2,3,2,2,22,2.2,Low
+R032,Female,18,2nd Year,"Above Tk 12,000",Family + part-time job,4,2,5,5,3,4,4,4,3,4,38,3.8,High
+R033,Male,23,2nd Year,"Tk 8,001–12,000",Family,2,3,4,3,1,3,3,5,3,3,30,3.0,Moderate
+R034,Male,22,3rd Year,"Tk 5,001–8,000",Family,2,2,3,1,2,1,3,3,3,1,21,2.1,Low
+R035,Female,20,2nd Year,"Tk 3,000–5,000",Family,4,5,5,4,5,5,5,5,5,5,48,4.8,High
+R036,Female,23,4th Year,"Tk 3,000–5,000",Other,3,2,3,2,1,3,5,2,3,4,28,2.8,Moderate
+R037,Female,19,2nd Year,"Tk 3,000–5,000",Family,4,2,4,3,4,3,4,3,3,3,33,3.3,Moderate
+R038,Female,22,2nd Year,"Below Tk 3,000",Other,4,2,2,2,1,1,1,4,1,2,20,2.0,Low
+R039,Female,20,1st Year,"Tk 5,001–8,000",Family,4,3,5,4,3,3,5,4,4,3,38,3.8,High
+R040,Male,23,1st Year,"Tk 5,001–8,000",Family,5,5,5,4,3,4,3,3,2,4,38,3.8,High
+R041,Male,19,3rd Year,"Tk 3,000–5,000",Family,1,2,2,2,1,3,3,2,3,3,22,2.2,Low
+R042,Male,20,3rd Year,"Below Tk 3,000",Family,3,3,4,2,4,3,5,4,4,4,36,3.6,Moderate
+R043,Female,20,3rd Year,"Tk 5,001–8,000",Family,4,5,4,4,4,3,4,4,4,1,37,3.7,High
+R044,Male,18,1st Year,"Tk 3,000–5,000",Family,5,3,4,4,3,3,3,4,4,1,34,3.4,Moderate
+R045,Female,24,3rd Year,"Tk 5,001–8,000",Family,2,2,2,2,1,1,3,2,3,1,19,1.9,Low
+R046,Male,20,2nd Year,"Above Tk 12,000",Part-time job,3,2,4,3,2,4,4,4,4,4,34,3.4,Moderate
+R047,Male,21,1st Year,"Above Tk 12,000",Family,2,4,4,3,2,3,3,3,4,2,30,3.0,Moderate
+R048,Female,19,2nd Year,"Tk 3,000–5,000",Family,3,2,5,5,3,4,4,5,4,4,39,3.9,High
+R049,Male,22,2nd Year,"Tk 5,001–8,000",Family + part-time job,3,5,5,3,2,4,3,3,3,2,33,3.3,Moderate
+R050,Female,20,4th Year,"Tk 3,000–5,000",Family,5,4,4,3,2,5,4,5,3,4,39,3.9,High
+R051,Female,21,3rd Year,"Tk 5,001–8,000",Family,3,3,4,3,1,4,3,3,3,4,31,3.1,Moderate
+R052,Female,24,4th Year,"Above Tk 12,000",Family,2,3,4,3,1,4,4,4,2,3,30,3.0,Moderate
+R053,Male,22,2nd Year,"Tk 8,001–12,000",Family,4,3,3,2,3,3,4,5,3,4,34,3.4,Moderate
+R054,Male,23,2nd Year,"Above Tk 12,000",Family,3,2,3,4,3,1,4,4,4,3,31,3.1,Moderate
+R055,Female,20,2nd Year,"Tk 3,000–5,000",Scholarship,4,2,5,4,4,5,4,3,3,4,38,3.8,High
+R056,Male,22,2nd Year,"Tk 3,000–5,000",Family,4,3,4,3,2,2,3,3,1,3,28,2.8,Moderate
+R057,Female,18,1st Year,"Tk 5,001–8,000",Family,2,3,3,4,3,3,4,3,5,3,33,3.3,Moderate
+R058,Male,23,3rd Year,"Tk 3,000–5,000",Family + part-time job,3,3,4,2,1,4,5,5,2,5,34,3.4,Moderate
+R059,Male,18,1st Year,"Below Tk 3,000",Family,2,2,2,2,2,2,2,1,3,1,19,1.9,Low
+R060,Male,20,3rd Year,"Below Tk 3,000",Family + part-time job,3,3,2,2,3,1,4,4,3,1,26,2.6,Moderate
+R061,Female,19,2nd Year,"Tk 3,000–5,000",Family,2,1,2,2,1,4,3,4,3,2,24,2.4,Moderate
+R062,Female,22,1st Year,"Tk 3,000–5,000",Family,3,5,4,4,4,4,3,5,2,3,37,3.7,High
+R063,Male,20,3rd Year,"Tk 5,001–8,000",Scholarship,4,3,5,4,5,3,4,4,4,5,41,4.1,High
+R064,Male,24,1st Year,"Tk 5,001–8,000",Family,1,1,1,3,3,3,4,1,4,1,22,2.2,Low
+R065,Male,18,2nd Year,"Below Tk 3,000",Family,3,3,5,3,5,5,2,4,3,2,35,3.5,Moderate
+R066,Female,21,2nd Year,"Tk 5,001–8,000",Family + part-time job,3,5,3,3,3,2,4,2,3,3,31,3.1,Moderate
+R067,Male,21,4th Year,"Tk 5,001–8,000",Family,5,3,5,2,2,3,4,3,4,3,34,3.4,Moderate
+R068,Male,21,1st Year,"Tk 3,000–5,000",Family,4,4,5,4,1,3,5,3,1,5,35,3.5,Moderate
+R069,Male,24,2nd Year,"Tk 5,001–8,000",Family + part-time job,3,4,3,3,2,2,3,4,2,1,27,2.7,Moderate
+R070,Female,20,4th Year,"Tk 5,001–8,000",Family,4,5,4,3,3,3,4,3,4,3,36,3.6,Moderate
+R071,Female,22,4th Year,"Tk 8,001–12,000",Family,3,4,5,3,1,4,4,3,3,3,33,3.3,Moderate
+R072,Male,21,2nd Year,"Below Tk 3,000",Family,5,3,3,3,2,5,5,3,3,5,37,3.7,High
+R073,Female,22,2nd Year,"Tk 8,001–12,000",Family,3,4,4,3,3,4,2,5,2,2,32,3.2,Moderate
+R074,Male,19,2nd Year,"Tk 3,000–5,000",Part-time job,3,2,5,5,3,3,3,3,3,5,35,3.5,Moderate
+R075,Male,21,4th Year,"Tk 3,000–5,000",Family,3,3,4,3,5,5,5,5,3,5,41,4.1,High
+R076,Female,21,2nd Year,"Below Tk 3,000",Family,2,4,4,3,3,3,4,4,4,3,34,3.4,Moderate
+R077,Female,19,1st Year,"Tk 8,001–12,000",Family,5,5,5,3,3,4,4,4,3,5,41,4.1,High
+R078,Female,20,4th Year,"Tk 5,001–8,000",Scholarship,5,5,3,2,3,4,4,4,2,4,36,3.6,Moderate
+R079,Female,20,2nd Year,"Below Tk 3,000",Family,3,3,3,3,3,3,3,4,3,4,32,3.2,Moderate
+R080,Female,21,3rd Year,"Tk 3,000–5,000",Family,4,4,5,4,2,3,3,4,4,4,37,3.7,High
+R081,Female,22,1st Year,"Tk 8,001–12,000",Family,1,3,5,1,1,2,3,4,4,1,25,2.5,Moderate
+R082,Male,22,1st Year,"Below Tk 3,000",Family + part-time job,1,1,2,3,1,2,3,2,1,2,18,1.8,Low
+R083,Male,20,4th Year,"Tk 5,001–8,000",Family + part-time job,5,2,3,3,3,3,2,4,2,4,31,3.1,Moderate
+R084,Male,20,3rd Year,"Tk 3,000–5,000",Family,3,4,4,2,2,3,4,5,2,2,31,3.1,Moderate
+R085,Female,20,1st Year,"Below Tk 3,000",Family,3,2,3,2,4,3,3,3,2,2,27,2.7,Moderate
+R086,Female,21,2nd Year,"Tk 3,000–5,000",Family,3,2,4,4,3,4,2,4,3,3,32,3.2,Moderate
+R087,Male,21,4th Year,"Above Tk 12,000",Part-time job,3,5,4,3,3,3,4,5,3,4,37,3.7,High
+R088,Male,21,3rd Year,"Tk 5,001–8,000",Family,2,1,3,3,1,3,2,2,4,2,23,2.3,Low
+R089,Female,21,4th Year,"Below Tk 3,000",Family,3,2,3,2,1,3,3,4,3,5,29,2.9,Moderate
+R090,Female,19,1st Year,"Tk 3,000–5,000",Family,2,4,1,3,1,2,4,3,3,2,25,2.5,Moderate
+R091,Female,21,1st Year,"Above Tk 12,000",Family + part-time job,4,3,5,3,2,3,4,4,2,4,34,3.4,Moderate
+R092,Male,21,2nd Year,"Tk 5,001–8,000",Family,3,3,4,3,3,5,5,3,5,2,36,3.6,Moderate
+R093,Male,21,2nd Year,"Above Tk 12,000",Family,4,4,3,4,2,5,4,4,4,4,38,3.8,High
+R094,Female,22,3rd Year,"Tk 8,001–12,000",Scholarship,4,4,4,1,2,5,3,4,3,2,32,3.2,Moderate
+R095,Male,25,3rd Year,"Tk 5,001–8,000",Family,3,2,2,1,3,3,4,2,4,4,28,2.8,Moderate
+R096,Female,19,2nd Year,"Tk 3,000–5,000",Family + part-time job,5,3,2,2,3,3,5,4,3,3,33,3.3,Moderate
+R097,Male,23,4th Year,"Tk 5,001–8,000",Family,1,2,3,1,3,2,3,2,2,2,21,2.1,Low
+R098,Female,21,1st Year,"Below Tk 3,000",Family + part-time job,3,4,4,4,3,3,4,5,4,2,36,3.6,Moderate
+R099,Female,25,4th Year,"Tk 5,001–8,000",Other,2,4,2,2,3,1,1,2,3,4,24,2.4,Moderate
+R100,Female,22,4th Year,"Tk 8,001–12,000",Family,4,2,4,3,3,2,3,4,3,3,31,3.1,Moderate
+R101,Female,21,3rd Year,"Below Tk 3,000",Family,4,3,4,5,1,3,4,3,3,4,34,3.4,Moderate
+R102,Female,20,1st Year,"Tk 5,001–8,000",Family,3,3,2,4,3,4,4,4,4,4,35,3.5,Moderate
+R103,Male,18,1st Year,"Below Tk 3,000",Scholarship,5,2,5,3,4,3,2,4,4,2,34,3.4,Moderate
+R104,Female,23,2nd Year,"Tk 5,001–8,000",Family,4,3,2,4,2,3,4,4,3,5,34,3.4,Moderate
+R105,Female,25,3rd Year,"Tk 5,001–8,000",Family + part-time job,2,1,2,1,2,3,5,5,3,3,27,2.7,Moderate
+R106,Female,19,2nd Year,"Below Tk 3,000",Family,3,4,4,1,4,2,4,3,2,4,31,3.1,Moderate
+R107,Female,19,2nd Year,"Tk 5,001–8,000",Family,5,3,3,3,3,3,4,3,3,3,33,3.3,Moderate
+R108,Female,23,3rd Year,"Tk 8,001–12,000",Family,4,4,3,1,1,2,2,3,2,1,23,2.3,Low
+R109,Female,21,4th Year,"Tk 3,000–5,000",Family,2,2,1,2,4,2,3,3,3,3,25,2.5,Moderate
+R110,Male,20,4th Year,"Tk 5,001–8,000",Family,2,3,3,5,2,2,5,4,4,2,32,3.2,Moderate
+R111,Male,19,2nd Year,"Below Tk 3,000",Other,3,3,4,3,2,4,2,1,2,3,27,2.7,Moderate
+R112,Male,21,3rd Year,"Tk 5,001–8,000",Family,3,3,4,4,3,3,4,5,3,5,37,3.7,High
+R113,Prefer not to say,22,1st Year,"Tk 8,001–12,000",Other,3,4,5,2,3,4,5,5,4,3,38,3.8,High
+R114,Female,18,2nd Year,"Tk 3,000–5,000",Part-time job,4,2,3,2,1,3,2,2,2,1,22,2.2,Low
+R115,Male,22,2nd Year,"Above Tk 12,000",Family,3,3,5,3,3,3,3,3,3,1,30,3.0,Moderate
+R116,Prefer not to say,20,3rd Year,"Below Tk 3,000",Family,2,1,4,4,2,1,3,3,3,3,26,2.6,Moderate
+R117,Male,22,1st Year,"Below Tk 3,000",Family + part-time job,3,4,4,3,2,2,3,3,2,4,30,3.0,Moderate
+R118,Male,24,1st Year,"Tk 3,000–5,000",Part-time job,4,3,4,3,1,3,3,5,2,3,31,3.1,Moderate
+R119,Female,22,4th Year,"Tk 3,000–5,000",Family,2,2,2,1,3,2,4,3,5,2,26,2.6,Moderate
+R120,Male,19,3rd Year,"Below Tk 3,000",Family,3,3,4,4,2,4,5,5,4,3,37,3.7,High
+R121,Female,20,2nd Year,"Tk 5,001–8,000",Family + part-time job,2,4,3,3,4,1,5,3,3,4,32,3.2,Moderate
+R122,Male,18,2nd Year,"Tk 3,000–5,000",Family,1,1,4,2,1,3,3,3,3,2,23,2.3,Low
+R123,Female,20,3rd Year,"Tk 8,001–12,000",Family,3,3,5,3,4,5,3,4,3,4,37,3.7,High
+R124,Male,19,3rd Year,"Tk 3,000–5,000",Family + part-time job,3,3,4,2,3,3,3,4,4,3,32,3.2,Moderate
+R125,Female,19,1st Year,"Tk 5,001–8,000",Scholarship,4,4,2,3,4,1,4,4,3,5,34,3.4,Moderate
+R126,Female,20,4th Year,"Tk 3,000–5,000",Scholarship,3,2,2,2,2,3,4,4,3,4,29,2.9,Moderate
+R127,Male,20,4th Year,"Below Tk 3,000",Family,1,1,2,1,1,2,2,1,3,2,16,1.6,Low
+R128,Female,24,4th Year,"Below Tk 3,000",Family,3,3,3,5,4,2,3,4,3,4,34,3.4,Moderate
+R129,Male,23,4th Year,"Tk 5,001–8,000",Family + part-time job,5,4,3,4,2,3,4,3,4,3,35,3.5,Moderate
+R130,Female,22,4th Year,"Tk 3,000–5,000",Family,3,2,3,2,3,2,4,4,3,4,30,3.0,Moderate
+R131,Female,23,2nd Year,"Tk 8,001–12,000",Family,5,4,5,3,5,4,3,4,3,5,41,4.1,High
+R132,Male,22,4th Year,"Tk 8,001–12,000",Family + part-time job,1,5,3,2,2,2,4,4,3,5,31,3.1,Moderate
+R133,Female,22,2nd Year,"Tk 8,001–12,000",Family + part-time job,4,2,5,4,1,3,2,5,3,4,33,3.3,Moderate
+R134,Male,19,2nd Year,"Above Tk 12,000",Family + part-time job,2,1,3,1,1,2,2,2,4,4,22,2.2,Low
+R135,Male,20,1st Year,"Tk 5,001–8,000",Family + part-time job,2,3,5,2,3,4,3,2,5,4,33,3.3,Moderate
+R136,Female,18,4th Year,"Tk 5,001–8,000",Family,5,2,2,2,3,3,3,3,4,3,30,3.0,Moderate
+R137,Female,20,1st Year,"Below Tk 3,000",Family,4,3,2,4,3,4,3,4,3,3,33,3.3,Moderate
+R138,Male,20,4th Year,"Tk 3,000–5,000",Family,3,2,3,4,3,3,3,3,3,4,31,3.1,Moderate
+R139,Female,19,4th Year,"Tk 3,000–5,000",Family + part-time job,4,3,3,2,4,2,3,3,3,3,30,3.0,Moderate
+R140,Female,20,3rd Year,"Tk 3,000–5,000",Family,2,4,3,2,1,2,2,3,3,1,23,2.3,Low
+R141,Male,21,2nd Year,"Tk 8,001–12,000",Family + part-time job,3,1,3,5,2,5,2,3,1,4,29,2.9,Moderate
+R142,Female,22,1st Year,"Tk 5,001–8,000",Family,4,4,4,4,2,4,5,5,3,3,38,3.8,High
+R143,Female,21,2nd Year,"Below Tk 3,000",Family,1,3,2,3,3,2,3,4,5,5,31,3.1,Moderate
+R144,Female,19,4th Year,"Tk 8,001–12,000",Family + part-time job,4,4,4,3,2,5,5,4,5,4,40,4.0,High
+R145,Female,21,1st Year,"Tk 3,000–5,000",Part-time job,2,2,4,2,3,2,3,3,3,1,25,2.5,Moderate
+R146,Female,20,4th Year,"Tk 8,001–12,000",Family,3,2,2,3,1,3,2,2,3,3,24,2.4,Moderate
+R147,Female,23,1st Year,"Below Tk 3,000",Family,3,2,3,2,1,2,3,3,3,2,24,2.4,Moderate
+R148,Female,22,2nd Year,"Tk 5,001–8,000",Family + part-time job,4,3,1,1,3,2,4,4,3,2,27,2.7,Moderate
+R149,Female,23,3rd Year,"Tk 8,001–12,000",Family,3,3,2,2,2,3,3,3,3,3,27,2.7,Moderate
+R150,Female,24,3rd Year,"Tk 8,001–12,000",Family,2,2,2,1,1,3,2,2,2,1,18,1.8,Low
+R151,Female,22,3rd Year,"Tk 8,001–12,000",Family,2,3,4,2,1,3,3,4,3,4,29,2.9,Moderate
+R152,Male,21,1st Year,"Tk 5,001–8,000",Family,3,2,1,3,2,2,2,3,3,3,24,2.4,Moderate
+R153,Female,21,1st Year,"Tk 3,000–5,000",Family,3,3,5,3,2,4,3,4,2,3,32,3.2,Moderate
+R154,Male,25,2nd Year,"Above Tk 12,000",Family + part-time job,2,3,3,5,2,3,5,5,2,3,33,3.3,Moderate
+R155,Male,20,1st Year,"Tk 8,001–12,000",Part-time job,5,2,3,4,4,5,5,4,4,4,40,4.0,High
+R156,Male,19,2nd Year,"Below Tk 3,000",Family + part-time job,2,3,2,1,1,2,3,1,3,2,20,2.0,Low
+R157,Female,23,2nd Year,"Above Tk 12,000",Family + part-time job,4,4,3,2,3,1,5,4,1,2,29,2.9,Moderate
+R158,Female,21,4th Year,"Tk 3,000–5,000",Family,5,5,3,4,2,4,4,3,2,3,35,3.5,Moderate
+R159,Female,20,2nd Year,"Below Tk 3,000",Family,4,5,4,3,5,3,5,5,3,3,40,4.0,High
+R160,Male,21,3rd Year,"Tk 5,001–8,000",Family,2,1,4,3,2,2,4,4,2,3,27,2.7,Moderate
+R161,Male,23,2nd Year,"Tk 3,000–5,000",Scholarship,5,4,3,3,3,3,5,2,3,3,34,3.4,Moderate
+R162,Male,21,2nd Year,"Tk 3,000–5,000",Scholarship,4,3,5,3,3,4,4,4,4,2,36,3.6,Moderate
+R163,Female,19,3rd Year,"Tk 3,000–5,000",Family,5,3,5,3,4,5,4,5,5,4,43,4.3,High
+R164,Male,23,3rd Year,"Tk 8,001–12,000",Part-time job,1,1,2,1,1,1,2,1,2,1,13,1.3,Low
+R165,Female,20,1st Year,"Tk 3,000–5,000",Family,2,1,3,3,2,2,4,5,5,2,29,2.9,Moderate
+R166,Female,20,1st Year,"Tk 3,000–5,000",Scholarship,1,3,3,2,3,1,2,3,4,2,24,2.4,Moderate
+R167,Male,20,2nd Year,"Tk 8,001–12,000",Scholarship,2,4,4,2,1,4,2,3,4,2,28,2.8,Moderate
+R168,Female,19,2nd Year,"Below Tk 3,000",Family,3,4,4,3,1,2,5,3,3,4,32,3.2,Moderate
+R169,Male,24,3rd Year,"Tk 3,000–5,000",Part-time job,5,4,5,4,2,3,3,3,5,5,39,3.9,High
+R170,Male,21,2nd Year,"Tk 5,001–8,000",Family,4,3,5,3,3,5,4,4,4,5,40,4.0,High
+R171,Male,20,3rd Year,"Tk 8,001–12,000",Part-time job,5,2,1,2,3,3,4,2,2,3,27,2.7,Moderate
+R172,Female,25,4th Year,"Tk 5,001–8,000",Family,1,1,3,3,2,3,1,3,4,5,26,2.6,Moderate
+R173,Male,22,1st Year,"Below Tk 3,000",Family,3,4,3,3,1,3,4,2,4,3,30,3.0,Moderate
+R174,Male,20,1st Year,"Tk 8,001–12,000",Family,3,3,4,4,2,3,3,3,4,3,32,3.2,Moderate
+R175,Male,23,3rd Year,"Tk 5,001–8,000",Family,4,3,4,1,3,3,3,4,4,4,33,3.3,Moderate
+R176,Female,22,3rd Year,"Tk 3,000–5,000",Family,2,4,4,3,2,2,3,5,3,5,33,3.3,Moderate
+R177,Male,20,1st Year,"Below Tk 3,000",Family + part-time job,5,4,4,3,4,3,3,5,4,4,39,3.9,High
+R178,Female,18,3rd Year,"Tk 3,000–5,000",Family,2,3,4,3,5,4,5,4,3,4,37,3.7,High
+R179,Female,21,4th Year,"Above Tk 12,000",Family,4,4,4,4,2,5,3,4,3,3,36,3.6,Moderate
+R180,Male,20,2nd Year,"Tk 8,001–12,000",Family,3,5,3,2,3,4,2,4,4,5,35,3.5,Moderate
+R181,Female,18,2nd Year,"Tk 8,001–12,000",Scholarship,3,2,4,4,3,4,4,5,5,3,37,3.7,High
+R182,Male,19,4th Year,"Below Tk 3,000",Family + part-time job,5,4,4,3,3,3,4,2,4,4,36,3.6,Moderate
+R183,Female,19,1st Year,"Tk 3,000–5,000",Family + part-time job,3,2,3,3,1,4,3,3,4,3,29,2.9,Moderate
+R184,Male,20,1st Year,"Tk 3,000–5,000",Scholarship,2,4,3,2,3,2,4,3,3,1,27,2.7,Moderate
+R185,Female,18,3rd Year,"Tk 3,000–5,000",Family + part-time job,4,3,4,3,2,3,4,5,4,3,35,3.5,Moderate
+R186,Male,19,1st Year,"Tk 5,001–8,000",Family,3,3,3,3,3,4,1,5,3,2,30,3.0,Moderate
+R187,Female,20,3rd Year,"Below Tk 3,000",Family,2,4,2,1,1,3,2,2,4,3,24,2.4,Moderate
+R188,Female,23,1st Year,"Tk 5,001–8,000",Family + part-time job,1,1,4,2,2,4,3,4,3,1,25,2.5,Moderate
+R189,Male,20,1st Year,"Below Tk 3,000",Scholarship,5,4,3,4,5,3,4,3,4,4,39,3.9,High
+R190,Female,20,4th Year,"Tk 5,001–8,000",Family,4,2,2,4,2,2,2,3,3,2,26,2.6,Moderate
+R191,Female,22,2nd Year,"Tk 3,000–5,000",Scholarship,4,3,3,3,2,1,1,5,2,2,26,2.6,Moderate
+R192,Male,20,4th Year,"Tk 8,001–12,000",Other,3,3,4,5,2,3,5,5,4,4,38,3.8,High
+R193,Male,20,2nd Year,"Tk 5,001–8,000",Family,2,4,3,4,4,4,4,4,4,5,38,3.8,High
+R194,Male,18,4th Year,"Tk 3,000–5,000",Part-time job,2,1,4,3,1,3,4,2,2,3,25,2.5,Moderate
+R195,Male,22,3rd Year,"Tk 3,000–5,000",Family,3,4,4,2,4,4,5,3,2,3,34,3.4,Moderate
+R196,Male,18,3rd Year,"Tk 5,001–8,000",Scholarship,3,4,5,3,3,4,5,4,3,4,38,3.8,High
+R197,Male,22,3rd Year,"Tk 5,001–8,000",Family,3,2,2,3,1,2,4,4,2,3,26,2.6,Moderate
+R198,Female,18,3rd Year,"Below Tk 3,000",Other,2,3,2,4,2,4,3,3,5,2,30,3.0,Moderate
+R199,Male,20,1st Year,"Tk 5,001–8,000",Family,5,2,2,2,3,4,3,4,4,2,31,3.1,Moderate
+R200,Male,22,1st Year,"Below Tk 3,000",Family,3,1,4,3,1,2,2,3,5,3,27,2.7,Moderate
+R201,Female,22,1st Year,"Tk 5,001–8,000",Family,2,2,4,3,2,3,5,3,2,2,28,2.8,Moderate
+R202,Female,24,4th Year,"Tk 3,000–5,000",Family,3,3,3,2,1,3,2,4,4,3,28,2.8,Moderate
+R203,Female,22,1st Year,"Tk 8,001–12,000",Family,4,2,3,4,2,4,2,4,4,2,31,3.1,Moderate
+R204,Female,20,3rd Year,"Tk 8,001–12,000",Family,2,2,3,2,2,2,3,5,3,3,27,2.7,Moderate
+R205,Female,21,4th Year,"Below Tk 3,000",Family,1,4,3,3,2,4,3,3,3,2,28,2.8,Moderate
+R206,Male,22,1st Year,"Above Tk 12,000",Family,2,1,3,3,2,4,3,2,2,2,24,2.4,Moderate
+R207,Female,20,1st Year,"Tk 8,001–12,000",Family,3,2,4,4,1,3,4,4,3,4,32,3.2,Moderate
+R208,Male,21,4th Year,"Below Tk 3,000",Family,2,4,4,4,1,3,2,3,4,3,30,3.0,Moderate
+R209,Female,20,2nd Year,"Tk 5,001–8,000",Family,2,3,5,2,2,2,3,3,3,4,29,2.9,Moderate
+R210,Female,21,2nd Year,"Below Tk 3,000",Family,2,3,3,1,2,3,1,3,1,3,22,2.2,Low
+R211,Male,20,2nd Year,"Below Tk 3,000",Family,2,4,3,4,2,4,3,3,5,2,32,3.2,Moderate
+R212,Prefer not to say,19,3rd Year,"Tk 3,000–5,000",Family,4,3,4,5,2,3,5,5,5,3,39,3.9,High
+R213,Male,23,4th Year,"Tk 3,000–5,000",Family,4,3,2,2,3,4,4,3,4,1,30,3.0,Moderate
+R214,Prefer not to say,18,3rd Year,"Tk 8,001–12,000",Family + part-time job,3,2,4,3,3,3,4,5,1,2,30,3.0,Moderate
+R215,Male,21,2nd Year,"Tk 3,000–5,000",Family,3,3,5,3,2,3,2,4,4,1,30,3.0,Moderate
+R216,Male,20,2nd Year,"Tk 3,000–5,000",Family,3,3,4,3,3,3,5,5,4,2,35,3.5,Moderate
+R217,Male,20,1st Year,"Below Tk 3,000",Family,5,4,4,5,2,4,3,5,5,2,39,3.9,High
+R218,Male,21,2nd Year,"Tk 5,001–8,000",Family,2,1,4,1,3,3,3,2,1,2,22,2.2,Low
+R219,Female,19,2nd Year,"Tk 5,001–8,000",Scholarship,4,4,2,1,5,4,2,4,5,4,35,3.5,Moderate
+R220,Male,20,4th Year,"Below Tk 3,000",Scholarship,3,5,4,2,4,3,4,5,5,3,38,3.8,High
+R221,Male,21,2nd Year,"Tk 3,000–5,000",Family + part-time job,3,2,3,2,1,3,2,2,3,2,23,2.3,Low
+R222,Prefer not to say,23,3rd Year,"Tk 5,001–8,000",Family,4,3,4,3,3,4,5,4,5,3,38,3.8,High
+R223,Male,21,1st Year,"Tk 5,001–8,000",Family + part-time job,4,2,4,3,3,4,3,4,5,3,35,3.5,Moderate
+R224,Male,24,3rd Year,"Tk 8,001–12,000",Scholarship,2,3,5,3,3,4,4,4,4,1,33,3.3,Moderate
+R225,Male,22,2nd Year,"Tk 8,001–12,000",Family,4,2,3,3,1,1,2,4,2,2,24,2.4,Moderate
+R226,Female,22,3rd Year,"Tk 5,001–8,000",Family,3,4,5,5,1,4,4,5,3,3,37,3.7,High
+R227,Female,19,3rd Year,"Tk 8,001–12,000",Family,3,5,4,2,1,5,4,3,4,4,35,3.5,Moderate
+R228,Female,22,4th Year,"Tk 3,000–5,000",Part-time job,4,2,4,2,2,3,3,4,2,3,29,2.9,Moderate
+R229,Female,21,1st Year,"Tk 3,000–5,000",Family + part-time job,3,4,1,3,3,3,2,4,2,2,27,2.7,Moderate
+R230,Female,20,3rd Year,"Above Tk 12,000",Family + part-time job,3,3,3,3,2,5,3,3,4,5,34,3.4,Moderate
+R231,Male,18,3rd Year,"Below Tk 3,000",Family + part-time job,4,3,4,2,2,2,1,3,2,2,25,2.5,Moderate
+R232,Male,18,1st Year,"Tk 3,000–5,000",Family,3,5,5,4,4,2,4,4,3,3,37,3.7,High
+R233,Male,19,3rd Year,"Tk 5,001–8,000",Family,3,3,3,4,2,4,4,3,2,4,32,3.2,Moderate
+R234,Female,19,3rd Year,"Tk 3,000–5,000",Family,4,4,3,5,3,4,3,5,5,4,40,4.0,High
+R235,Female,21,2nd Year,"Below Tk 3,000",Family,4,4,4,3,3,4,5,4,2,3,36,3.6,Moderate
+R236,Female,18,3rd Year,"Tk 5,001–8,000",Family + part-time job,3,3,3,3,3,3,2,3,3,2,28,2.8,Moderate
+R237,Male,21,4th Year,"Tk 5,001–8,000",Scholarship,3,3,4,4,2,3,5,5,5,3,37,3.7,High
+R238,Female,21,1st Year,"Below Tk 3,000",Family,2,1,2,3,1,3,1,3,3,1,20,2.0,Low
+R239,Female,22,4th Year,"Tk 3,000–5,000",Family,2,3,3,3,1,4,3,5,2,3,29,2.9,Moderate
+R240,Female,18,2nd Year,"Tk 8,001–12,000",Family,3,2,2,2,1,3,3,2,3,4,25,2.5,Moderate
+R241,Male,18,1st Year,"Tk 3,000–5,000",Family,3,5,4,2,3,3,2,4,3,2,31,3.1,Moderate
+R242,Male,21,3rd Year,"Above Tk 12,000",Family,5,3,4,3,1,4,4,5,3,2,34,3.4,Moderate
+R243,Female,23,4th Year,"Below Tk 3,000",Part-time job,2,2,3,1,2,5,3,4,3,3,28,2.8,Moderate
+R244,Female,23,4th Year,"Tk 8,001–12,000",Family + part-time job,4,4,3,4,3,5,3,3,3,5,37,3.7,High
+R245,Female,24,3rd Year,"Tk 5,001–8,000",Family,4,4,4,3,3,4,4,4,5,4,39,3.9,High
+R246,Male,20,2nd Year,"Below Tk 3,000",Part-time job,2,3,3,4,1,4,3,3,2,3,28,2.8,Moderate
+R247,Female,20,4th Year,"Tk 3,000–5,000",Scholarship,3,5,3,2,1,5,2,4,4,5,34,3.4,Moderate
+R248,Female,23,4th Year,"Tk 5,001–8,000",Family,3,1,3,2,3,3,2,2,3,3,25,2.5,Moderate
+R249,Female,21,3rd Year,"Tk 3,000–5,000",Family,4,4,3,3,2,3,3,3,4,4,33,3.3,Moderate
+R250,Female,22,3rd Year,"Tk 8,001–12,000",Family + part-time job,3,3,4,4,2,3,4,5,4,4,36,3.6,Moderate
+R251,Female,19,3rd Year,"Tk 3,000–5,000",Family,3,5,3,1,3,5,2,3,3,3,31,3.1,Moderate
+R252,Female,21,1st Year,"Below Tk 3,000",Family,2,3,5,4,1,3,4,3,5,4,34,3.4,Moderate
+R253,Female,24,1st Year,"Tk 3,000–5,000",Family,1,1,2,2,1,3,1,2,2,3,18,1.8,Low
+R254,Male,23,1st Year,"Tk 3,000–5,000",Other,4,3,4,5,4,4,3,4,3,2,36,3.6,Moderate
+R255,Female,21,2nd Year,"Below Tk 3,000",Family + part-time job,5,3,3,2,3,4,2,4,3,2,31,3.1,Moderate
+R256,Male,19,1st Year,"Above Tk 12,000",Family + part-time job,4,3,3,4,2,1,4,2,3,3,29,2.9,Moderate
+R257,Female,19,1st Year,"Tk 5,001–8,000",Family + part-time job,2,2,2,3,3,3,4,3,2,1,25,2.5,Moderate
+R258,Female,24,2nd Year,"Below Tk 3,000",Family,3,2,4,2,4,4,5,3,4,4,35,3.5,Moderate
+R259,Female,20,1st Year,"Tk 5,001–8,000",Family,5,5,5,3,4,5,5,4,5,4,45,4.5,High
+R260,Female,23,4th Year,"Below Tk 3,000",Family,3,2,3,4,2,2,3,3,3,4,29,2.9,Moderate
+R261,Prefer not to say,19,3rd Year,"Below Tk 3,000",Family,4,3,3,3,1,5,3,4,3,3,32,3.2,Moderate
+R262,Male,21,3rd Year,"Tk 5,001–8,000",Family,4,4,3,5,5,4,5,5,5,4,44,4.4,High
+R263,Male,19,4th Year,"Tk 5,001–8,000",Family + part-time job,5,5,5,4,5,4,4,5,5,3,45,4.5,High
+R264,Female,18,4th Year,"Below Tk 3,000",Family,1,2,3,4,2,3,3,4,3,2,27,2.7,Moderate
+R265,Female,21,2nd Year,"Tk 8,001–12,000",Family,3,2,4,3,3,3,3,3,2,3,29,2.9,Moderate
+R266,Male,18,1st Year,"Tk 5,001–8,000",Family,4,2,3,1,2,2,4,3,3,5,29,2.9,Moderate
+R267,Female,21,2nd Year,"Tk 5,001–8,000",Family,2,2,3,1,2,3,3,4,3,4,27,2.7,Moderate
+R268,Male,21,3rd Year,"Tk 3,000–5,000",Family + part-time job,2,2,3,2,2,3,4,4,4,3,29,2.9,Moderate
+R269,Female,18,2nd Year,"Tk 3,000–5,000",Family,4,3,4,1,1,2,2,3,2,4,26,2.6,Moderate
+R270,Female,23,3rd Year,"Below Tk 3,000",Family + part-time job,5,3,3,3,4,2,5,3,3,2,33,3.3,Moderate
+R271,Female,20,1st Year,"Tk 5,001–8,000",Family,2,1,3,2,1,1,3,4,2,2,21,2.1,Low
+R272,Female,22,2nd Year,"Tk 5,001–8,000",Family,4,3,4,3,5,5,5,5,5,4,43,4.3,High
+R273,Male,20,4th Year,"Tk 8,001–12,000",Family,3,3,2,3,4,4,4,3,5,2,33,3.3,Moderate
+R274,Female,24,2nd Year,"Tk 5,001–8,000",Part-time job,3,3,3,2,2,4,4,4,3,2,30,3.0,Moderate
+R275,Female,21,3rd Year,"Tk 8,001–12,000",Family,2,1,2,1,1,2,2,3,3,2,19,1.9,Low
+R276,Male,21,2nd Year,"Above Tk 12,000",Family,4,4,4,2,3,4,4,4,4,1,34,3.4,Moderate
+R277,Male,25,3rd Year,"Tk 8,001–12,000",Other,1,2,1,2,2,2,2,2,2,2,18,1.8,Low
+R278,Female,20,2nd Year,"Tk 3,000–5,000",Family,5,2,5,4,1,3,3,4,5,4,36,3.6,Moderate
+R279,Male,22,2nd Year,"Tk 8,001–12,000",Scholarship,4,4,3,2,3,4,3,4,5,3,35,3.5,Moderate
+R280,Male,23,3rd Year,"Tk 5,001–8,000",Family,1,1,3,1,3,2,1,3,3,1,19,1.9,Low
+R281,Male,21,3rd Year,"Tk 5,001–8,000",Family + part-time job,4,2,3,3,3,4,2,4,3,4,32,3.2,Moderate
+R282,Prefer not to say,19,1st Year,"Tk 3,000–5,000",Scholarship,5,2,5,2,4,3,4,4,3,2,34,3.4,Moderate
+R283,Female,20,1st Year,"Tk 3,000–5,000",Other,3,3,4,4,2,3,3,4,5,3,34,3.4,Moderate
+R284,Male,23,2nd Year,"Tk 3,000–5,000",Family,1,3,4,3,1,2,4,2,3,1,24,2.4,Moderate
+R285,Female,18,2nd Year,"Tk 5,001–8,000",Other,4,3,2,4,2,3,4,5,4,2,33,3.3,Moderate
+R286,Male,21,4th Year,"Tk 5,001–8,000",Part-time job,2,1,2,1,1,3,4,3,3,2,22,2.2,Low
+R287,Female,22,1st Year,"Tk 3,000–5,000",Family,4,4,4,4,2,4,4,4,5,2,37,3.7,High
+R288,Male,23,1st Year,"Above Tk 12,000",Family,3,5,3,4,3,3,4,5,3,3,36,3.6,Moderate
+R289,Male,18,3rd Year,"Tk 5,001–8,000",Family,4,3,3,2,2,3,3,4,3,1,28,2.8,Moderate
+R290,Male,19,2nd Year,"Tk 3,000–5,000",Family + part-time job,2,4,2,3,1,3,2,2,3,2,24,2.4,Moderate
+R291,Male,22,4th Year,"Tk 3,000–5,000",Family,4,3,3,5,1,3,3,3,3,4,32,3.2,Moderate
+R292,Female,20,2nd Year,"Tk 5,001–8,000",Scholarship,1,3,4,3,2,4,3,4,2,3,29,2.9,Moderate
+R293,Male,23,3rd Year,"Tk 3,000–5,000",Family,4,4,4,2,3,5,5,5,4,4,40,4.0,High
+R294,Female,20,3rd Year,"Tk 5,001–8,000",Family,3,2,5,2,4,3,3,2,4,2,30,3.0,Moderate
+R295,Male,18,3rd Year,"Tk 3,000–5,000",Family,5,5,3,2,2,4,3,5,3,5,37,3.7,High
+R296,Female,19,4th Year,"Tk 8,001–12,000",Family,4,4,4,4,3,3,4,4,1,4,35,3.5,Moderate
+R297,Female,18,2nd Year,"Tk 5,001–8,000",Family,4,2,3,3,3,2,3,4,3,3,30,3.0,Moderate
+R298,Male,20,1st Year,"Tk 8,001–12,000",Family,2,3,3,2,1,3,4,2,1,5,26,2.6,Moderate
+R299,Female,21,4th Year,"Tk 3,000–5,000",Family,4,5,5,3,3,4,5,3,5,3,40,4.0,High
+R300,Male,22,4th Year,"Tk 3,000–5,000",Scholarship,3,3,3,1,2,4,3,3,4,1,27,2.7,Moderate
+R301,Female,20,2nd Year,"Tk 3,000–5,000",Family,4,3,3,1,2,4,3,4,3,2,29,2.9,Moderate
+R302,Female,20,1st Year,"Below Tk 3,000",Family,4,3,4,3,4,3,3,4,5,4,37,3.7,High
+R303,Female,22,1st Year,"Tk 5,001–8,000",Family + part-time job,4,2,3,4,3,3,3,2,4,3,31,3.1,Moderate
+R304,Male,20,3rd Year,"Tk 5,001–8,000",Scholarship,4,5,5,4,3,3,3,5,5,4,41,4.1,High
+R305,Male,20,1st Year,"Tk 8,001–12,000",Part-time job,2,4,3,1,1,2,3,4,5,2,27,2.7,Moderate
+R306,Male,20,2nd Year,"Below Tk 3,000",Scholarship,4,4,3,4,2,5,4,4,4,1,35,3.5,Moderate
+R307,Female,23,4th Year,"Tk 5,001–8,000",Family,3,2,3,4,4,4,5,4,3,3,35,3.5,Moderate
+R308,Male,23,3rd Year,"Tk 3,000–5,000",Family,4,5,4,3,3,1,3,5,3,5,36,3.6,Moderate
+R309,Female,21,2nd Year,"Tk 5,001–8,000",Part-time job,3,4,3,2,1,4,3,2,2,1,25,2.5,Moderate
+R310,Female,21,1st Year,"Tk 8,001–12,000",Family,4,3,3,4,3,2,4,5,3,3,34,3.4,Moderate
+R311,Female,23,2nd Year,"Above Tk 12,000",Family,2,2,3,2,2,2,3,2,2,2,22,2.2,Low
+R312,Female,20,1st Year,"Tk 5,001–8,000",Family,3,3,4,4,3,4,4,3,3,4,35,3.5,Moderate
+R313,Female,20,1st Year,"Tk 3,000–5,000",Family + part-time job,3,2,4,1,2,3,3,3,3,3,27,2.7,Moderate
+R314,Male,21,3rd Year,"Tk 3,000–5,000",Scholarship,3,4,4,3,2,4,3,4,4,2,33,3.3,Moderate
+R315,Male,22,3rd Year,"Tk 3,000–5,000",Family,4,3,2,4,3,3,4,3,3,3,32,3.2,Moderate
+R316,Male,19,1st Year,"Tk 8,001–12,000",Family,3,2,4,3,2,3,2,5,2,4,30,3.0,Moderate
+R317,Male,18,3rd Year,"Tk 3,000–5,000",Family,3,3,5,5,2,2,2,3,3,4,32,3.2,Moderate
+R318,Female,22,1st Year,"Tk 8,001–12,000",Family + part-time job,4,2,4,3,2,2,3,3,3,5,31,3.1,Moderate
+R319,Male,24,3rd Year,"Tk 3,000–5,000",Family,4,4,5,4,5,3,5,3,5,4,42,4.2,High
+R320,Female,19,2nd Year,"Tk 8,001–12,000",Family,3,2,3,3,1,2,2,4,4,3,27,2.7,Moderate
+R321,Female,21,4th Year,"Tk 8,001–12,000",Part-time job,3,4,4,3,3,4,3,5,4,4,37,3.7,High
+R322,Prefer not to say,20,2nd Year,"Tk 3,000–5,000",Family,5,3,5,4,4,4,4,5,4,3,41,4.1,High
+R323,Male,19,3rd Year,"Tk 5,001–8,000",Family + part-time job,2,4,3,1,2,2,2,3,3,1,23,2.3,Low
+R324,Female,19,3rd Year,"Below Tk 3,000",Family + part-time job,3,3,4,3,5,3,5,4,5,4,39,3.9,High
+R325,Male,23,1st Year,"Tk 8,001–12,000",Family,3,3,3,3,2,3,3,4,3,3,30,3.0,Moderate
+R326,Female,22,2nd Year,"Above Tk 12,000",Family,4,4,3,1,1,4,4,4,3,4,32,3.2,Moderate
+R327,Male,19,1st Year,"Tk 8,001–12,000",Scholarship,3,3,4,4,5,5,5,4,3,3,39,3.9,High
+R328,Male,20,3rd Year,"Tk 3,000–5,000",Scholarship,3,4,3,3,1,2,3,3,3,2,27,2.7,Moderate
+R329,Female,24,2nd Year,"Below Tk 3,000",Family,3,2,2,3,1,2,3,4,3,2,25,2.5,Moderate
+R330,Male,20,1st Year,"Tk 3,000–5,000",Family + part-time job,3,2,3,3,3,3,4,4,2,3,30,3.0,Moderate
+R331,Female,21,2nd Year,"Below Tk 3,000",Family + part-time job,5,4,2,5,4,3,4,4,3,3,37,3.7,High
+R332,Male,23,1st Year,"Tk 5,001–8,000",Part-time job,3,4,3,1,1,1,3,3,2,1,22,2.2,Low
+R333,Female,20,3rd Year,"Tk 5,001–8,000",Family,5,4,5,4,4,3,5,5,4,5,44,4.4,High
+R334,Female,20,4th Year,"Below Tk 3,000",Family,4,4,5,3,4,3,5,5,4,5,42,4.2,High
+R335,Male,21,1st Year,"Tk 3,000–5,000",Family,3,4,5,3,5,5,4,4,3,3,39,3.9,High
+R336,Female,21,4th Year,"Tk 3,000–5,000",Family,4,3,4,4,4,3,4,3,5,2,36,3.6,Moderate
+R337,Female,20,4th Year,"Tk 3,000–5,000",Scholarship,4,2,4,3,1,2,3,2,4,3,28,2.8,Moderate
+R338,Male,22,1st Year,"Tk 5,001–8,000",Family,3,3,3,5,1,4,4,4,4,2,33,3.3,Moderate
+R339,Female,18,2nd Year,"Tk 5,001–8,000",Family,2,5,3,2,4,3,5,5,4,4,37,3.7,High
+R340,Male,20,2nd Year,"Tk 8,001–12,000",Family,2,2,3,3,1,2,2,5,3,3,26,2.6,Moderate
+R341,Female,19,1st Year,"Above Tk 12,000",Family,4,4,5,3,3,3,5,5,4,4,40,4.0,High
+R342,Female,24,4th Year,"Below Tk 3,000",Family,4,3,4,4,5,5,5,5,4,2,41,4.1,High
+R343,Female,19,4th Year,"Tk 3,000–5,000",Family,2,3,3,3,3,3,2,4,3,2,28,2.8,Moderate
+R344,Male,20,3rd Year,"Tk 5,001–8,000",Part-time job,4,4,3,3,3,3,4,4,4,3,35,3.5,Moderate
+R345,Prefer not to say,18,2nd Year,"Tk 8,001–12,000",Part-time job,3,3,3,1,2,2,2,2,3,3,24,2.4,Moderate
+R346,Female,20,3rd Year,"Above Tk 12,000",Family,4,4,3,2,2,3,4,5,5,3,35,3.5,Moderate
+R347,Female,18,1st Year,"Tk 3,000–5,000",Family,4,3,2,3,2,3,3,3,2,3,28,2.8,Moderate
+R348,Male,19,4th Year,"Below Tk 3,000",Family,2,3,3,2,1,4,4,4,3,4,30,3.0,Moderate
+R349,Male,21,1st Year,"Tk 8,001–12,000",Family,4,4,4,3,3,4,4,4,4,3,37,3.7,High
+R350,Male,20,4th Year,"Above Tk 12,000",Family,4,2,2,1,3,2,4,4,3,3,28,2.8,Moderate
+R351,Female,18,1st Year,"Tk 3,000–5,000",Family + part-time job,2,5,3,4,2,4,2,4,3,3,32,3.2,Moderate
+R352,Male,22,3rd Year,"Tk 3,000–5,000",Family,3,2,4,1,1,2,3,4,4,3,27,2.7,Moderate
+R353,Female,22,3rd Year,"Below Tk 3,000",Family,4,2,3,4,1,3,3,2,3,1,26,2.6,Moderate
+R354,Female,20,4th Year,"Above Tk 12,000",Family,3,5,4,3,1,3,2,4,5,4,34,3.4,Moderate
+R355,Male,19,1st Year,"Below Tk 3,000",Family + part-time job,3,1,4,3,1,3,3,4,2,4,28,2.8,Moderate
+R356,Female,22,3rd Year,"Tk 5,001–8,000",Family,5,5,4,3,3,3,5,4,5,4,41,4.1,High
+R357,Male,19,2nd Year,"Above Tk 12,000",Family + part-time job,4,4,5,3,2,2,3,4,4,4,35,3.5,Moderate
+R358,Female,21,3rd Year,"Tk 8,001–12,000",Family + part-time job,4,3,3,3,2,2,2,4,2,4,29,2.9,Moderate
+R359,Male,19,1st Year,"Tk 3,000–5,000",Family + part-time job,2,3,4,1,2,2,4,5,4,3,30,3.0,Moderate
+R360,Male,22,4th Year,"Tk 5,001–8,000",Part-time job,3,4,3,1,1,2,5,3,4,3,29,2.9,Moderate
+R361,Male,20,4th Year,"Below Tk 3,000",Family,5,3,5,4,4,4,4,5,4,4,42,4.2,High
+R362,Female,23,3rd Year,"Tk 5,001–8,000",Family,2,2,3,3,2,3,4,4,3,3,29,2.9,Moderate
+R363,Male,21,2nd Year,"Tk 3,000–5,000",Family,3,4,3,3,5,3,4,4,1,4,34,3.4,Moderate
+R364,Female,21,4th Year,"Below Tk 3,000",Family + part-time job,4,2,4,4,3,5,5,5,4,4,40,4.0,High
+R365,Male,20,2nd Year,"Tk 8,001–12,000",Family,2,3,3,2,5,4,5,5,4,3,36,3.6,Moderate
+R366,Female,18,4th Year,"Tk 8,001–12,000",Scholarship,4,3,1,2,3,4,3,4,2,4,30,3.0,Moderate
+R367,Male,23,2nd Year,"Below Tk 3,000",Family + part-time job,2,3,4,3,2,3,3,3,3,4,30,3.0,Moderate
+R368,Female,20,1st Year,"Tk 5,001–8,000",Family,4,2,3,3,2,2,3,2,2,5,28,2.8,Moderate
+R369,Female,25,1st Year,"Tk 5,001–8,000",Family + part-time job,4,3,5,5,5,5,4,4,3,4,42,4.2,High
+R370,Female,21,3rd Year,"Tk 8,001–12,000",Part-time job,4,4,4,3,3,3,4,4,3,1,33,3.3,Moderate
+R371,Male,21,4th Year,"Tk 8,001–12,000",Other,4,4,5,3,2,4,5,4,2,5,38,3.8,High
+R372,Female,20,1st Year,"Tk 5,001–8,000",Part-time job,2,1,3,4,3,3,5,4,2,3,30,3.0,Moderate
+R373,Female,23,2nd Year,"Below Tk 3,000",Family,4,3,2,1,5,4,3,5,3,4,34,3.4,Moderate
+R374,Male,21,3rd Year,"Tk 3,000–5,000",Family,4,3,4,3,3,3,4,5,4,5,38,3.8,High
+R375,Male,20,1st Year,"Tk 5,001–8,000",Other,2,3,3,3,1,3,4,4,4,3,30,3.0,Moderate
+R376,Female,21,1st Year,"Tk 5,001–8,000",Family,5,4,5,5,3,3,4,5,4,3,41,4.1,High
+R377,Male,19,1st Year,"Above Tk 12,000",Family,3,2,4,3,1,4,2,2,3,3,27,2.7,Moderate
+R378,Male,21,3rd Year,"Below Tk 3,000",Family + part-time job,4,4,5,3,5,5,3,4,3,3,39,3.9,High
+R379,Female,21,3rd Year,"Tk 8,001–12,000",Family,4,3,4,5,3,3,5,4,3,4,38,3.8,High
+R380,Male,22,2nd Year,"Tk 5,001–8,000",Family,5,3,4,5,3,5,3,4,4,3,39,3.9,High
+R381,Female,18,1st Year,"Tk 5,001–8,000",Family,2,1,2,2,1,2,2,2,2,2,18,1.8,Low
+R382,Male,19,1st Year,"Tk 3,000–5,000",Family,4,4,2,3,1,3,3,3,2,2,27,2.7,Moderate
+R383,Female,21,1st Year,"Below Tk 3,000",Family,1,3,3,2,2,3,2,4,3,1,24,2.4,Moderate
+R384,Male,21,4th Year,"Tk 3,000–5,000",Other,3,3,3,3,3,3,1,2,3,3,27,2.7,Moderate
+R385,Male,23,2nd Year,"Tk 5,001–8,000",Family,4,3,3,2,2,1,5,4,3,3,30,3.0,Moderate
+R386,Female,23,2nd Year,"Tk 5,001–8,000",Other,3,4,5,2,3,4,3,4,5,5,38,3.8,High
+R387,Male,19,3rd Year,"Tk 5,001–8,000",Family,4,5,5,4,4,4,5,5,4,5,45,4.5,High
+R388,Male,20,2nd Year,"Tk 5,001–8,000",Family,4,3,5,3,4,4,2,4,3,4,36,3.6,Moderate
+R389,Male,22,3rd Year,"Below Tk 3,000",Family,3,5,5,4,2,4,3,2,4,2,34,3.4,Moderate
+R390,Male,21,1st Year,"Tk 5,001–8,000",Family,4,4,2,4,3,3,3,3,3,3,32,3.2,Moderate
+R391,Female,23,1st Year,"Tk 5,001–8,000",Family,3,1,3,3,1,3,2,4,3,1,24,2.4,Moderate
+R392,Male,22,3rd Year,"Below Tk 3,000",Family,5,2,3,2,1,2,4,3,4,2,28,2.8,Moderate
+R393,Female,23,2nd Year,"Below Tk 3,000",Family,5,2,4,3,2,4,5,4,3,3,35,3.5,Moderate
+R394,Male,18,4th Year,"Tk 8,001–12,000",Family,2,2,3,3,3,4,3,3,1,2,26,2.6,Moderate
+R395,Male,18,2nd Year,"Tk 3,000–5,000",Family,4,4,4,4,4,4,3,4,3,3,37,3.7,High
+R396,Male,21,2nd Year,"Tk 5,001–8,000",Family,2,2,5,2,1,2,4,2,3,2,25,2.5,Moderate
+R397,Female,20,3rd Year,"Tk 3,000–5,000",Family,2,3,4,3,1,2,3,3,3,3,27,2.7,Moderate
+R398,Female,18,2nd Year,"Tk 5,001–8,000",Family,4,5,3,5,4,4,5,4,3,4,41,4.1,High
+R399,Female,23,1st Year,"Below Tk 3,000",Family,3,4,4,2,1,3,4,3,5,4,33,3.3,Moderate
+R400,Female,20,1st Year,"Tk 3,000–5,000",Family,4,3,4,4,2,3,5,4,4,3,36,3.6,Moderate
+R401,Female,22,1st Year,"Below Tk 3,000",Family,2,3,2,1,3,2,3,1,2,1,20,2.0,Low
+R402,Male,22,2nd Year,"Tk 3,000–5,000",Family,4,2,4,4,3,5,2,4,5,4,37,3.7,High
+R403,Male,19,1st Year,"Tk 3,000–5,000",Family,3,3,3,5,4,5,4,5,4,3,39,3.9,High
+R404,Male,18,4th Year,"Tk 3,000–5,000",Family,2,4,5,3,2,5,5,5,4,4,39,3.9,High
+R405,Prefer not to say,19,3rd Year,"Tk 5,001–8,000",Family + part-time job,4,4,3,1,1,4,5,3,4,3,32,3.2,Moderate
+R406,Female,18,3rd Year,"Tk 5,001–8,000",Family,3,4,4,4,1,5,4,4,4,5,38,3.8,High
+R407,Male,19,4th Year,"Above Tk 12,000",Family,4,4,4,3,1,3,4,4,3,2,32,3.2,Moderate
+R408,Male,21,2nd Year,"Tk 8,001–12,000",Family,4,2,3,2,2,2,4,3,1,4,27,2.7,Moderate
+R409,Male,21,2nd Year,"Below Tk 3,000",Scholarship,4,3,3,3,3,2,5,4,4,3,34,3.4,Moderate
+R410,Male,19,3rd Year,"Tk 5,001–8,000",Family,4,4,4,2,4,2,3,4,1,1,29,2.9,Moderate
+R411,Female,18,2nd Year,"Above Tk 12,000",Part-time job,3,4,4,4,3,3,3,5,1,2,32,3.2,Moderate
+R412,Female,24,3rd Year,"Tk 8,001–12,000",Part-time job,4,3,4,4,1,5,3,5,4,3,36,3.6,Moderate
+R413,Male,19,4th Year,"Tk 3,000–5,000",Family + part-time job,3,3,4,2,1,5,4,4,4,4,34,3.4,Moderate
+R414,Male,21,3rd Year,"Tk 8,001–12,000",Family,4,1,4,3,3,3,5,3,4,2,32,3.2,Moderate
+R415,Female,22,3rd Year,"Tk 5,001–8,000",Family,4,4,4,3,3,4,3,2,3,2,32,3.2,Moderate
+R416,Female,20,2nd Year,"Tk 3,000–5,000",Family,2,3,2,4,2,3,3,4,2,3,28,2.8,Moderate
+R417,Male,21,2nd Year,"Tk 5,001–8,000",Family,5,3,2,4,2,4,2,3,2,4,31,3.1,Moderate
+R418,Female,20,1st Year,"Below Tk 3,000",Family,3,3,4,3,3,4,4,4,4,4,36,3.6,Moderate
+R419,Female,23,4th Year,"Tk 3,000–5,000",Family + part-time job,4,2,4,1,3,2,3,4,2,2,27,2.7,Moderate
+R420,Female,23,2nd Year,"Tk 5,001–8,000",Family + part-time job,2,2,4,2,3,2,4,5,2,4,30,3.0,Moderate
+R421,Male,22,4th Year,"Tk 3,000–5,000",Part-time job,4,4,3,3,4,3,4,3,5,3,36,3.6,Moderate
+R422,Female,20,2nd Year,"Tk 5,001–8,000",Family,3,4,2,3,2,4,2,2,3,4,29,2.9,Moderate
+R423,Prefer not to say,18,1st Year,"Tk 3,000–5,000",Family,4,4,4,3,2,3,3,3,4,4,34,3.4,Moderate
+R424,Female,21,2nd Year,"Tk 3,000–5,000",Family,3,3,4,4,1,1,1,3,2,4,26,2.6,Moderate
+R425,Female,23,3rd Year,"Tk 5,001–8,000",Family,3,2,2,2,1,5,2,3,4,3,27,2.7,Moderate
+R426,Female,23,2nd Year,"Tk 5,001–8,000",Family,2,4,4,3,2,1,4,4,3,2,29,2.9,Moderate
+R427,Female,19,3rd Year,"Below Tk 3,000",Family,4,4,4,1,1,3,3,3,3,3,29,2.9,Moderate
+R428,Male,19,3rd Year,"Above Tk 12,000",Scholarship,4,4,3,2,3,4,3,3,3,3,32,3.2,Moderate
+R429,Male,21,3rd Year,"Tk 3,000–5,000",Family + part-time job,4,3,4,4,5,4,5,4,4,5,42,4.2,High
+R430,Female,21,2nd Year,"Tk 5,001–8,000",Other,2,4,3,3,3,4,3,2,1,3,28,2.8,Moderate
+R431,Female,24,2nd Year,"Tk 8,001–12,000",Other,4,3,4,4,4,3,3,5,3,5,38,3.8,High
+R432,Female,21,2nd Year,"Above Tk 12,000",Family,2,3,4,1,2,4,2,2,2,2,24,2.4,Moderate
+R433,Male,20,2nd Year,"Below Tk 3,000",Family + part-time job,4,2,5,4,2,3,4,4,3,4,35,3.5,Moderate
+R434,Female,24,1st Year,"Above Tk 12,000",Family,3,2,3,2,4,4,4,4,4,4,34,3.4,Moderate
+R435,Female,20,2nd Year,"Tk 3,000–5,000",Family,1,5,3,2,4,5,3,4,4,4,35,3.5,Moderate
+R436,Female,19,1st Year,"Tk 3,000–5,000",Family,5,4,5,5,5,4,5,4,5,5,47,4.7,High
+R437,Prefer not to say,22,3rd Year,"Tk 3,000–5,000",Family,5,5,5,2,4,3,4,4,4,5,41,4.1,High
+R438,Male,24,4th Year,"Tk 3,000–5,000",Part-time job,4,4,5,4,4,5,5,5,3,4,43,4.3,High
+R439,Female,19,4th Year,"Tk 5,001–8,000",Family,3,2,3,2,3,3,3,5,4,2,30,3.0,Moderate
+R440,Male,21,2nd Year,"Tk 5,001–8,000",Family,3,1,1,3,2,2,3,5,4,3,27,2.7,Moderate
+R441,Female,20,2nd Year,"Tk 5,001–8,000",Family,4,4,4,2,4,3,4,3,5,4,37,3.7,High
+R442,Male,24,4th Year,"Tk 3,000–5,000",Family,4,3,4,2,2,2,3,3,3,3,29,2.9,Moderate
+R443,Female,21,3rd Year,"Tk 3,000–5,000",Family,4,3,4,3,5,4,4,5,5,3,40,4.0,High
+R444,Female,23,2nd Year,"Below Tk 3,000",Family,4,4,5,3,3,1,3,3,2,3,31,3.1,Moderate
+R445,Female,19,2nd Year,"Tk 5,001–8,000",Family + part-time job,5,4,5,1,5,3,4,5,5,3,40,4.0,High
+R446,Male,23,1st Year,"Tk 3,000–5,000",Family + part-time job,3,4,5,5,2,3,4,4,3,4,37,3.7,High
+R447,Female,18,1st Year,"Tk 3,000–5,000",Other,3,5,5,4,4,4,4,4,3,4,40,4.0,High
+R448,Female,24,2nd Year,"Tk 5,001–8,000",Family + part-time job,4,3,5,4,1,2,4,4,3,3,33,3.3,Moderate
+R449,Female,20,3rd Year,"Below Tk 3,000",Family,2,4,1,3,3,2,4,2,3,2,26,2.6,Moderate
+R450,Female,19,4th Year,"Tk 5,001–8,000",Family + part-time job,2,2,2,3,1,3,3,3,4,5,28,2.8,Moderate
+R451,Female,22,1st Year,"Above Tk 12,000",Family,2,1,3,1,2,2,2,2,2,2,19,1.9,Low
+R452,Female,18,3rd Year,"Below Tk 3,000",Other,3,4,4,5,3,4,3,4,3,2,35,3.5,Moderate
+R453,Female,22,1st Year,"Tk 8,001–12,000",Family,2,4,3,3,3,5,5,3,3,3,34,3.4,Moderate
+R454,Female,23,2nd Year,"Tk 8,001–12,000",Family,4,4,3,3,3,2,3,3,4,4,33,3.3,Moderate
+R455,Female,21,3rd Year,"Above Tk 12,000",Family,4,4,4,2,3,4,4,4,4,3,36,3.6,Moderate
+R456,Male,22,1st Year,"Tk 5,001–8,000",Part-time job,2,1,4,1,2,3,4,2,2,3,24,2.4,Moderate
+R457,Female,19,3rd Year,"Below Tk 3,000",Family,2,3,4,3,3,2,4,4,3,5,33,3.3,Moderate
+R458,Male,21,3rd Year,"Tk 8,001–12,000",Family,4,4,3,2,1,2,2,3,4,3,28,2.8,Moderate
+R459,Female,20,1st Year,"Tk 3,000–5,000",Family,2,3,4,1,1,1,4,4,2,3,25,2.5,Moderate
+R460,Male,23,1st Year,"Tk 5,001–8,000",Family,2,3,4,5,2,3,4,4,5,3,35,3.5,Moderate
+R461,Male,22,1st Year,"Tk 5,001–8,000",Family,4,3,5,5,3,3,4,4,4,3,38,3.8,High
+R462,Female,21,3rd Year,"Below Tk 3,000",Family,4,4,3,2,4,4,2,3,3,2,31,3.1,Moderate
+R463,Male,18,1st Year,"Tk 3,000–5,000",Family,4,4,3,2,2,4,4,5,4,4,36,3.6,Moderate
+R464,Female,18,1st Year,"Tk 3,000–5,000",Family,3,3,5,4,1,4,3,4,3,2,32,3.2,Moderate
+R465,Female,20,3rd Year,"Tk 3,000–5,000",Family,2,3,3,4,1,2,4,3,2,4,28,2.8,Moderate
+R466,Female,22,3rd Year,"Tk 3,000–5,000",Family,5,2,2,2,2,3,4,4,2,4,30,3.0,Moderate
+R467,Female,18,1st Year,"Tk 5,001–8,000",Family,3,3,4,3,2,4,3,4,3,4,33,3.3,Moderate
+R468,Male,23,1st Year,"Tk 5,001–8,000",Scholarship,3,2,3,2,1,2,4,4,4,3,28,2.8,Moderate
+R469,Female,19,2nd Year,"Tk 5,001–8,000",Family,2,4,5,2,3,1,4,3,4,3,31,3.1,Moderate
+R470,Male,20,3rd Year,"Tk 5,001–8,000",Other,5,5,5,4,4,4,5,5,3,3,43,4.3,High
+R471,Female,20,2nd Year,"Tk 8,001–12,000",Scholarship,3,2,2,1,1,2,2,4,2,2,21,2.1,Low
+R472,Male,19,1st Year,"Tk 5,001–8,000",Part-time job,4,3,4,5,2,3,5,3,3,4,36,3.6,Moderate
+R473,Female,19,2nd Year,"Tk 3,000–5,000",Family,5,5,3,5,4,4,5,4,3,3,41,4.1,High
+R474,Female,23,2nd Year,"Tk 3,000–5,000",Family,2,3,3,4,1,3,3,3,3,2,27,2.7,Moderate
+R475,Female,20,4th Year,"Tk 8,001–12,000",Family + part-time job,4,2,3,3,4,3,4,4,2,4,33,3.3,Moderate
+R476,Female,23,3rd Year,"Tk 5,001–8,000",Family,3,4,4,4,3,3,3,4,4,4,36,3.6,Moderate
+R477,Female,21,2nd Year,"Tk 3,000–5,000",Family,3,3,3,1,3,4,3,5,5,5,35,3.5,Moderate
+R478,Male,20,1st Year,"Below Tk 3,000",Family + part-time job,4,5,5,3,1,4,4,2,4,3,35,3.5,Moderate
+R479,Male,19,2nd Year,"Tk 3,000–5,000",Family + part-time job,4,3,3,4,3,3,3,4,4,4,35,3.5,Moderate
+R480,Male,18,4th Year,"Above Tk 12,000",Family,1,2,3,4,1,4,3,3,3,2,26,2.6,Moderate
+R481,Male,22,2nd Year,"Below Tk 3,000",Family,4,1,5,3,2,3,4,5,4,2,33,3.3,Moderate
+R482,Male,20,4th Year,"Tk 3,000–5,000",Family,2,4,3,5,3,4,3,5,4,2,35,3.5,Moderate
+R483,Male,22,1st Year,"Tk 5,001–8,000",Family,4,3,4,3,1,3,2,3,2,2,27,2.7,Moderate
+R484,Male,20,1st Year,"Above Tk 12,000",Family,2,3,4,2,4,3,2,4,3,3,30,3.0,Moderate
+R485,Male,18,2nd Year,"Tk 3,000–5,000",Family,2,2,5,3,3,4,4,3,3,3,32,3.2,Moderate
+R486,Female,22,4th Year,"Tk 8,001–12,000",Family,2,1,2,1,1,1,3,2,3,3,19,1.9,Low
+R487,Male,25,1st Year,"Tk 3,000–5,000",Family,2,2,1,1,1,3,3,3,1,2,19,1.9,Low
+R488,Female,23,1st Year,"Tk 3,000–5,000",Family,3,2,2,4,4,4,3,4,5,2,33,3.3,Moderate
+R489,Female,18,1st Year,"Tk 3,000–5,000",Family + part-time job,4,4,4,3,2,3,4,5,2,2,33,3.3,Moderate
+R490,Male,23,2nd Year,"Tk 5,001–8,000",Family,2,3,2,2,2,2,3,4,2,2,24,2.4,Moderate
+R491,Female,20,1st Year,"Below Tk 3,000",Family,4,2,3,2,5,2,4,3,3,3,31,3.1,Moderate
+R492,Female,21,1st Year,"Tk 3,000–5,000",Family,3,2,2,4,2,3,3,3,2,5,29,2.9,Moderate
+R493,Female,22,4th Year,"Below Tk 3,000",Family + part-time job,4,4,3,4,2,3,3,4,5,5,37,3.7,High
+R494,Male,21,2nd Year,"Tk 5,001–8,000",Family,2,4,3,3,4,4,3,4,1,3,31,3.1,Moderate
+R495,Male,23,1st Year,"Tk 3,000–5,000",Family,2,2,2,2,2,2,4,3,3,3,25,2.5,Moderate
+R496,Male,20,2nd Year,"Tk 5,001–8,000",Scholarship,4,3,2,2,3,4,2,3,2,1,26,2.6,Moderate
+R497,Female,19,3rd Year,"Below Tk 3,000",Family,4,4,5,5,4,4,5,5,5,3,44,4.4,High
+R498,Male,19,4th Year,"Tk 3,000–5,000",Family,4,4,4,4,1,4,5,4,5,5,40,4.0,High
+R499,Male,21,1st Year,"Tk 3,000–5,000",Other,3,3,5,3,2,3,4,4,3,4,34,3.4,Moderate
+R500,Female,21,1st Year,"Tk 5,001–8,000",Family,4,3,3,4,3,2,4,3,3,3,32,3.2,Moderate
+R501,Female,23,2nd Year,"Tk 8,001–12,000",Family,4,2,3,4,5,4,3,4,4,5,38,3.8,High
+R502,Female,21,2nd Year,"Tk 3,000–5,000",Family,4,4,5,4,4,4,5,5,5,5,45,4.5,High
+R503,Male,23,2nd Year,"Tk 3,000–5,000",Family,3,2,2,1,2,2,3,4,3,3,25,2.5,Moderate
+R504,Male,24,1st Year,"Tk 3,000–5,000",Family,3,1,2,1,1,2,1,2,2,1,16,1.6,Low
+R505,Female,19,4th Year,"Tk 5,001–8,000",Family,3,1,2,2,2,2,3,1,3,2,21,2.1,Low
+R506,Male,22,1st Year,"Tk 5,001–8,000",Family,3,3,3,3,2,3,2,3,4,3,29,2.9,Moderate
+R507,Female,19,2nd Year,"Tk 8,001–12,000",Family + part-time job,2,3,4,3,3,3,2,4,5,4,33,3.3,Moderate
+R508,Male,20,3rd Year,"Tk 5,001–8,000",Family + part-time job,3,3,4,3,3,4,4,4,3,1,32,3.2,Moderate
+R509,Female,19,1st Year,"Tk 5,001–8,000",Family,3,3,4,2,2,3,4,3,3,2,29,2.9,Moderate
+R510,Male,19,1st Year,"Tk 3,000–5,000",Family,3,4,5,4,1,3,3,3,3,4,33,3.3,Moderate
+R511,Female,20,1st Year,"Tk 5,001–8,000",Family,2,2,1,2,1,3,3,3,4,3,24,2.4,Moderate
+R512,Female,21,2nd Year,"Above Tk 12,000",Family,3,4,3,2,3,3,4,3,3,4,32,3.2,Moderate
+R513,Female,22,1st Year,"Below Tk 3,000",Family,2,4,3,2,4,5,3,2,4,3,32,3.2,Moderate
+R514,Female,21,4th Year,"Tk 8,001–12,000",Family,2,3,4,2,1,2,3,2,2,2,23,2.3,Low
+R515,Female,23,3rd Year,"Below Tk 3,000",Family,4,4,3,1,2,3,3,4,3,2,29,2.9,Moderate
+R516,Male,18,3rd Year,"Tk 5,001–8,000",Scholarship,5,3,3,3,4,4,4,3,3,5,37,3.7,High
+R517,Male,22,2nd Year,"Tk 5,001–8,000",Family,4,4,4,3,3,3,5,5,4,2,37,3.7,High
+R518,Male,21,4th Year,"Tk 5,001–8,000",Family,2,1,1,2,3,4,2,2,3,3,23,2.3,Low
+R519,Female,23,2nd Year,"Tk 5,001–8,000",Family,4,3,3,2,3,2,4,4,4,3,32,3.2,Moderate
+R520,Male,21,1st Year,"Tk 5,001–8,000",Family,4,3,3,1,3,3,3,4,4,4,32,3.2,Moderate
+R521,Female,24,2nd Year,"Tk 3,000–5,000",Family,4,3,5,2,4,3,3,3,4,4,35,3.5,Moderate
+R522,Male,22,2nd Year,"Tk 5,001–8,000",Family,2,1,4,2,1,2,2,3,2,2,21,2.1,Low
+R523,Male,21,1st Year,"Tk 8,001–12,000",Family,4,5,3,3,5,4,4,4,5,4,41,4.1,High
+R524,Female,22,4th Year,"Tk 5,001–8,000",Family,4,2,4,3,2,3,3,4,2,2,29,2.9,Moderate
+R525,Male,20,4th Year,"Above Tk 12,000",Family,3,3,2,3,3,3,3,4,4,4,32,3.2,Moderate
+R526,Male,24,2nd Year,"Below Tk 3,000",Family,3,3,4,5,5,4,5,4,4,4,41,4.1,High
+R527,Male,21,2nd Year,"Tk 3,000–5,000",Family + part-time job,3,1,5,2,2,5,5,3,2,3,31,3.1,Moderate
+R528,Male,21,1st Year,"Above Tk 12,000",Family,4,2,3,4,3,3,4,5,3,3,34,3.4,Moderate
+R529,Female,24,1st Year,"Tk 8,001–12,000",Family,5,3,5,2,2,3,5,4,4,4,37,3.7,High
+R530,Male,21,4th Year,"Tk 3,000–5,000",Family + part-time job,2,4,4,3,4,2,4,4,4,4,35,3.5,Moderate
+R531,Female,19,4th Year,"Below Tk 3,000",Family,4,3,5,3,4,3,4,3,3,3,35,3.5,Moderate
+R532,Female,19,1st Year,"Tk 5,001–8,000",Family,4,3,5,1,2,2,4,3,3,5,32,3.2,Moderate
+R533,Male,20,4th Year,"Tk 5,001–8,000",Family,3,4,4,5,2,3,2,2,4,2,31,3.1,Moderate
+R534,Female,23,2nd Year,"Tk 3,000–5,000",Family + part-time job,4,5,3,3,2,3,5,3,2,4,34,3.4,Moderate
+R535,Female,20,3rd Year,"Below Tk 3,000",Family + part-time job,4,3,3,3,2,3,4,3,2,3,30,3.0,Moderate
+R536,Male,20,2nd Year,"Tk 8,001–12,000",Family,5,5,4,4,2,3,4,4,4,4,39,3.9,High
+R537,Female,23,3rd Year,"Below Tk 3,000",Family,2,3,4,4,4,2,5,2,2,3,31,3.1,Moderate
+R538,Female,20,2nd Year,"Tk 5,001–8,000",Family + part-time job,3,3,4,5,3,3,3,4,4,4,36,3.6,Moderate
+R539,Male,20,2nd Year,"Below Tk 3,000",Family,4,3,5,3,4,3,4,4,4,4,38,3.8,High
+R540,Female,22,2nd Year,"Tk 8,001–12,000",Family,3,5,5,4,3,4,5,4,3,4,40,4.0,High
+R541,Female,19,2nd Year,"Tk 3,000–5,000",Family,1,2,3,2,1,2,4,3,3,3,24,2.4,Moderate
+R542,Female,23,1st Year,"Tk 5,001–8,000",Part-time job,4,3,3,4,3,2,5,3,4,3,34,3.4,Moderate
+R543,Male,24,4th Year,"Tk 8,001–12,000",Family,3,4,5,2,1,2,5,5,4,2,33,3.3,Moderate
+R544,Female,20,1st Year,"Tk 3,000–5,000",Family,2,5,3,3,2,1,2,3,3,2,26,2.6,Moderate
+R545,Female,24,1st Year,"Above Tk 12,000",Family,2,4,2,1,2,2,1,2,1,1,18,1.8,Low
+R546,Prefer not to say,19,3rd Year,"Below Tk 3,000",Family,4,2,5,4,2,3,4,4,2,4,34,3.4,Moderate
+R547,Female,21,3rd Year,"Tk 8,001–12,000",Family,3,2,2,2,1,2,4,3,1,2,22,2.2,Low
+R548,Female,20,4th Year,"Below Tk 3,000",Part-time job,3,2,2,1,2,4,4,3,3,3,27,2.7,Moderate
+R549,Female,21,4th Year,"Tk 8,001–12,000",Family,3,2,4,3,2,3,3,3,3,2,28,2.8,Moderate
+R550,Female,20,1st Year,"Tk 3,000–5,000",Family,2,3,3,2,3,2,5,4,3,4,31,3.1,Moderate
+R551,Male,22,4th Year,"Tk 8,001–12,000",Family,3,5,3,4,5,4,5,5,4,4,42,4.2,High
+R552,Female,22,3rd Year,"Tk 3,000–5,000",Scholarship,5,4,5,4,4,4,5,5,5,5,46,4.6,High
+R553,Female,23,2nd Year,"Below Tk 3,000",Family,2,3,2,2,3,3,4,3,3,3,28,2.8,Moderate
+R554,Male,19,4th Year,"Tk 5,001–8,000",Family,4,3,4,2,3,4,1,4,3,4,32,3.2,Moderate
+R555,Female,23,3rd Year,"Tk 5,001–8,000",Family,5,2,4,3,2,4,5,4,3,3,35,3.5,Moderate
+R556,Female,19,3rd Year,"Below Tk 3,000",Family,5,4,4,5,3,4,4,2,3,3,37,3.7,High
+R557,Female,20,2nd Year,"Tk 3,000–5,000",Other,2,1,1,1,1,2,1,4,1,1,15,1.5,Low
+R558,Female,23,1st Year,"Tk 8,001–12,000",Family,4,1,3,4,2,3,3,4,3,2,29,2.9,Moderate
+R559,Female,19,2nd Year,"Above Tk 12,000",Family,3,4,4,1,3,3,2,3,1,5,29,2.9,Moderate
+R560,Female,20,4th Year,"Tk 5,001–8,000",Family,4,4,4,3,1,3,3,2,2,2,28,2.8,Moderate
+R561,Male,24,2nd Year,"Below Tk 3,000",Family,4,4,5,3,4,3,5,4,4,5,41,4.1,High
+R562,Female,19,4th Year,"Tk 5,001–8,000",Family,1,4,2,2,4,3,3,3,3,5,30,3.0,Moderate
+R563,Female,23,4th Year,"Tk 5,001–8,000",Part-time job,2,2,4,2,3,4,1,3,3,3,27,2.7,Moderate
+R564,Male,21,1st Year,"Tk 5,001–8,000",Family + part-time job,3,1,3,3,1,4,2,2,3,1,23,2.3,Low
+R565,Male,23,2nd Year,"Tk 3,000–5,000",Family,3,3,4,5,1,3,5,4,2,3,33,3.3,Moderate
+R566,Male,20,1st Year,"Below Tk 3,000",Family,4,5,4,4,2,4,4,5,2,4,38,3.8,High
+R567,Female,19,3rd Year,"Tk 5,001–8,000",Family,4,3,3,3,3,4,3,3,2,1,29,2.9,Moderate
+R568,Female,23,1st Year,"Tk 3,000–5,000",Part-time job,2,4,3,4,3,4,4,4,3,3,34,3.4,Moderate
+R569,Female,24,1st Year,"Tk 5,001–8,000",Family + part-time job,4,4,4,4,5,2,5,5,4,3,40,4.0,High
+R570,Female,21,1st Year,"Above Tk 12,000",Family,4,5,5,4,4,4,5,4,4,4,43,4.3,High
+R571,Female,21,4th Year,"Below Tk 3,000",Family,2,4,2,4,4,3,4,4,4,3,34,3.4,Moderate
+R572,Female,20,1st Year,"Tk 5,001–8,000",Family,4,5,4,4,3,5,5,5,3,4,42,4.2,High
+R573,Prefer not to say,19,1st Year,"Tk 3,000–5,000",Family,1,3,4,3,1,5,4,4,3,4,32,3.2,Moderate
+R574,Female,22,2nd Year,"Tk 3,000–5,000",Family + part-time job,3,2,3,5,1,5,3,4,3,3,32,3.2,Moderate
+R575,Female,20,2nd Year,"Tk 5,001–8,000",Family,5,4,4,3,3,5,4,4,4,4,40,4.0,High
+R576,Male,21,4th Year,"Tk 5,001–8,000",Family,3,5,3,5,5,3,3,4,4,2,37,3.7,High
+R577,Female,22,1st Year,"Above Tk 12,000",Family + part-time job,4,2,5,3,2,4,5,4,2,3,34,3.4,Moderate
+R578,Female,23,3rd Year,"Tk 5,001–8,000",Family,3,3,4,4,2,3,3,5,3,3,33,3.3,Moderate
+R579,Male,19,2nd Year,"Tk 8,001–12,000",Family,3,4,3,3,4,2,2,3,4,4,32,3.2,Moderate
+R580,Male,22,2nd Year,"Tk 8,001–12,000",Scholarship,3,3,3,4,1,3,3,5,4,3,32,3.2,Moderate
+R581,Female,18,4th Year,"Above Tk 12,000",Family,5,3,4,3,1,3,5,5,2,2,33,3.3,Moderate
+R582,Male,19,3rd Year,"Tk 5,001–8,000",Scholarship,2,2,2,5,3,3,4,4,4,3,32,3.2,Moderate
+R583,Female,18,3rd Year,"Tk 3,000–5,000",Part-time job,2,1,2,2,2,1,2,3,1,3,19,1.9,Low
+R584,Female,20,2nd Year,"Tk 8,001–12,000",Family,3,4,3,4,2,5,4,4,3,4,36,3.6,Moderate
+R585,Female,20,1st Year,"Tk 8,001–12,000",Scholarship,4,4,3,3,4,5,2,3,3,3,34,3.4,Moderate
+R586,Male,22,2nd Year,"Tk 3,000–5,000",Family,5,5,5,4,4,3,5,4,4,3,42,4.2,High
+R587,Male,23,4th Year,"Tk 8,001–12,000",Scholarship,3,4,3,3,3,5,5,5,2,2,35,3.5,Moderate
+R588,Female,22,4th Year,"Tk 3,000–5,000",Other,3,4,4,3,3,3,4,4,3,3,34,3.4,Moderate
+R589,Male,20,3rd Year,"Tk 3,000–5,000",Family + part-time job,4,2,3,4,3,4,3,4,3,3,33,3.3,Moderate
+R590,Male,18,2nd Year,"Below Tk 3,000",Family,3,3,2,4,2,2,4,2,3,2,27,2.7,Moderate
+R591,Female,19,4th Year,"Tk 3,000–5,000",Scholarship,3,1,4,3,5,2,3,3,3,3,30,3.0,Moderate
+R592,Female,20,1st Year,"Tk 3,000–5,000",Family,4,4,3,3,3,2,2,3,3,4,31,3.1,Moderate
+R593,Male,21,3rd Year,"Tk 8,001–12,000",Part-time job,1,3,2,2,1,4,3,4,4,2,26,2.6,Moderate
+R594,Male,19,1st Year,"Tk 3,000–5,000",Part-time job,2,2,3,4,3,3,3,4,2,3,29,2.9,Moderate
+R595,Female,20,4th Year,"Below Tk 3,000",Family,2,2,2,3,2,3,2,1,1,2,20,2.0,Low
+R596,Female,25,4th Year,"Tk 8,001–12,000",Family,3,3,4,2,1,4,4,3,2,5,31,3.1,Moderate
+R597,Female,20,1st Year,"Tk 5,001–8,000",Family,2,3,3,3,2,3,3,3,3,2,27,2.7,Moderate
+R598,Male,24,4th Year,"Below Tk 3,000",Family,3,4,4,3,2,4,4,5,4,3,36,3.6,Moderate
+R599,Female,22,4th Year,"Tk 3,000–5,000",Family,3,3,5,3,2,3,3,4,4,3,33,3.3,Moderate
+R600,Female,22,2nd Year,"Tk 3,000–5,000",Family,3,4,2,2,4,2,4,3,4,3,31,3.1,Moderate
+R601,Female,25,2nd Year,"Tk 8,001–12,000",Scholarship,3,3,4,2,2,2,2,3,4,4,29,2.9,Moderate
+R602,Male,18,4th Year,"Tk 8,001–12,000",Family,3,1,4,1,4,3,3,3,4,3,29,2.9,Moderate
+R603,Female,20,2nd Year,"Above Tk 12,000",Family,3,4,2,1,2,3,3,2,2,2,24,2.4,Moderate
+R604,Female,21,2nd Year,"Tk 3,000–5,000",Family + part-time job,2,3,2,3,3,3,3,3,4,3,29,2.9,Moderate
+R605,Female,19,4th Year,"Tk 3,000–5,000",Family,3,4,5,4,3,3,3,3,4,2,34,3.4,Moderate
+R606,Male,21,2nd Year,"Tk 5,001–8,000",Family,3,3,2,2,2,4,3,4,2,3,28,2.8,Moderate
+R607,Female,25,1st Year,"Tk 5,001–8,000",Scholarship,2,4,4,2,4,3,3,4,3,3,32,3.2,Moderate
+R608,Prefer not to say,19,2nd Year,"Tk 5,001–8,000",Family,2,2,2,4,1,5,4,4,2,3,29,2.9,Moderate
+R609,Male,22,3rd Year,"Tk 5,001–8,000",Family + part-time job,4,3,4,1,2,4,2,5,3,4,32,3.2,Moderate
+R610,Male,18,3rd Year,"Tk 3,000–5,000",Family,3,3,4,2,4,5,3,3,3,2,32,3.2,Moderate
+R611,Female,20,3rd Year,"Below Tk 3,000",Family,3,3,2,3,3,3,4,4,2,2,29,2.9,Moderate
+R612,Male,22,4th Year,"Tk 5,001–8,000",Family,3,3,3,3,4,3,5,4,3,4,35,3.5,Moderate
+R613,Female,22,2nd Year,"Tk 5,001–8,000",Part-time job,4,3,5,4,2,2,4,4,3,1,32,3.2,Moderate
+R614,Male,20,3rd Year,"Tk 5,001–8,000",Part-time job,1,1,4,3,2,3,3,3,3,1,24,2.4,Moderate
+R615,Male,21,1st Year,"Below Tk 3,000",Family,3,4,3,3,3,4,3,3,1,2,29,2.9,Moderate
+R616,Female,21,4th Year,"Tk 3,000–5,000",Family + part-time job,5,3,4,4,2,4,3,4,5,5,39,3.9,High
+R617,Female,21,4th Year,"Above Tk 12,000",Family + part-time job,2,3,3,3,2,3,3,3,4,4,30,3.0,Moderate
+R618,Female,20,2nd Year,"Tk 5,001–8,000",Family,1,3,3,1,1,3,3,3,2,2,22,2.2,Low
+R619,Male,25,4th Year,"Above Tk 12,000",Family,3,2,4,2,5,3,3,2,3,2,29,2.9,Moderate
+R620,Female,24,3rd Year,"Tk 5,001–8,000",Family,3,1,4,3,2,2,5,5,4,4,33,3.3,Moderate
+R621,Male,19,1st Year,"Tk 8,001–12,000",Family + part-time job,2,3,4,2,2,3,2,2,2,1,23,2.3,Low
+R622,Female,18,3rd Year,"Tk 8,001–12,000",Family,4,2,3,2,2,4,3,3,3,4,30,3.0,Moderate
+R623,Female,25,1st Year,"Tk 5,001–8,000",Family,4,4,4,2,3,5,4,4,5,4,39,3.9,High
+R624,Male,21,1st Year,"Tk 5,001–8,000",Family,4,5,5,2,4,3,3,4,4,4,38,3.8,High
+R625,Female,21,4th Year,"Tk 3,000–5,000",Family,4,4,3,3,3,2,5,5,4,5,38,3.8,High
+R626,Male,20,2nd Year,"Tk 8,001–12,000",Part-time job,2,5,3,3,3,3,3,1,2,2,27,2.7,Moderate
+R627,Male,22,3rd Year,"Tk 5,001–8,000",Family,2,1,3,2,3,3,3,2,2,3,24,2.4,Moderate
+R628,Male,22,3rd Year,"Tk 3,000–5,000",Other,5,4,5,5,3,3,4,5,3,3,40,4.0,High
+R629,Female,19,4th Year,"Below Tk 3,000",Family,4,4,3,2,3,3,4,4,4,3,34,3.4,Moderate
+R630,Female,21,4th Year,"Above Tk 12,000",Family + part-time job,3,4,2,5,1,5,2,3,1,2,28,2.8,Moderate
+R631,Female,23,4th Year,"Tk 5,001–8,000",Family,5,3,4,4,4,4,4,3,4,2,37,3.7,High
+R632,Male,21,3rd Year,"Below Tk 3,000",Part-time job,2,2,3,3,3,2,4,3,3,3,28,2.8,Moderate
+R633,Female,19,2nd Year,"Tk 3,000–5,000",Family,3,2,4,3,2,3,4,4,2,4,31,3.1,Moderate
+R634,Female,22,1st Year,"Above Tk 12,000",Family,5,4,3,1,2,3,3,3,1,1,26,2.6,Moderate
+R635,Male,21,1st Year,"Tk 8,001–12,000",Family,2,4,4,4,1,4,3,5,3,2,32,3.2,Moderate
+R636,Male,22,4th Year,"Above Tk 12,000",Family,4,4,3,4,3,3,4,5,5,4,39,3.9,High
+R637,Female,23,4th Year,"Below Tk 3,000",Family,5,4,4,3,1,4,3,4,3,3,34,3.4,Moderate
+R638,Male,20,1st Year,"Tk 8,001–12,000",Family,3,4,5,4,3,5,5,5,5,4,43,4.3,High
+R639,Female,18,1st Year,"Tk 3,000–5,000",Family,3,4,5,4,3,4,4,5,4,4,40,4.0,High
+R640,Female,21,3rd Year,"Below Tk 3,000",Family,4,3,2,3,4,3,3,4,5,5,36,3.6,Moderate
+R641,Male,18,2nd Year,"Tk 5,001–8,000",Other,4,3,4,3,4,4,4,3,4,3,36,3.6,Moderate
+R642,Male,22,2nd Year,"Tk 3,000–5,000",Family,1,1,4,3,2,4,3,5,2,1,26,2.6,Moderate
+R643,Female,20,1st Year,"Tk 5,001–8,000",Family,4,2,5,4,2,3,5,4,4,4,37,3.7,High
+R644,Female,20,2nd Year,"Tk 3,000–5,000",Family,3,3,4,2,1,2,2,4,3,1,25,2.5,Moderate
+R645,Female,23,1st Year,"Tk 3,000–5,000",Part-time job,5,5,4,2,3,4,5,5,5,5,43,4.3,High
+R646,Male,23,4th Year,"Below Tk 3,000",Family,2,1,3,4,3,3,4,4,3,3,30,3.0,Moderate
+R647,Female,19,3rd Year,"Tk 8,001–12,000",Family,2,2,2,2,1,2,3,3,3,2,22,2.2,Low
+R648,Female,23,2nd Year,"Tk 3,000–5,000",Part-time job,2,5,4,3,4,4,5,4,5,4,40,4.0,High
+R649,Male,18,2nd Year,"Tk 5,001–8,000",Other,2,3,4,4,2,2,3,3,2,1,26,2.6,Moderate
+R650,Male,22,2nd Year,"Below Tk 3,000",Family,3,1,2,3,2,2,2,2,2,1,20,2.0,Low
+R651,Male,22,1st Year,"Tk 8,001–12,000",Family,3,4,2,3,5,3,3,4,4,4,35,3.5,Moderate
+R652,Female,19,2nd Year,"Tk 5,001–8,000",Family,2,1,2,2,2,1,2,4,2,3,21,2.1,Low
+R653,Female,23,2nd Year,"Tk 8,001–12,000",Family,4,3,3,2,3,2,2,4,1,3,27,2.7,Moderate
+R654,Female,22,2nd Year,"Tk 5,001–8,000",Scholarship,3,1,3,1,2,2,3,2,2,1,20,2.0,Low
+R655,Female,19,3rd Year,"Below Tk 3,000",Family,3,4,3,4,3,4,4,4,4,3,36,3.6,Moderate
+R656,Female,20,4th Year,"Tk 3,000–5,000",Family,3,4,5,1,3,4,5,4,4,2,35,3.5,Moderate
+R657,Male,18,1st Year,"Tk 5,001–8,000",Scholarship,3,2,2,2,4,3,5,4,4,5,34,3.4,Moderate
+R658,Female,18,3rd Year,"Tk 8,001–12,000",Family,4,3,4,4,4,3,3,5,4,4,38,3.8,High
+R659,Female,21,2nd Year,"Tk 3,000–5,000",Family,3,2,3,2,4,2,4,2,4,4,30,3.0,Moderate
+R660,Female,23,4th Year,"Tk 3,000–5,000",Family,2,3,3,3,4,5,3,3,3,3,32,3.2,Moderate
+R661,Female,19,2nd Year,"Above Tk 12,000",Scholarship,4,2,4,2,2,4,4,3,2,1,28,2.8,Moderate
+R662,Female,21,2nd Year,"Tk 3,000–5,000",Family,2,2,2,4,3,3,3,2,2,1,24,2.4,Moderate
+R663,Male,21,4th Year,"Tk 8,001–12,000",Family + part-time job,3,2,3,2,1,3,2,5,4,1,26,2.6,Moderate
+R664,Male,22,3rd Year,"Tk 5,001–8,000",Family,2,4,3,3,3,1,4,3,3,3,29,2.9,Moderate
+R665,Female,23,3rd Year,"Tk 8,001–12,000",Part-time job,3,2,3,3,3,2,2,2,4,2,26,2.6,Moderate
+R666,Male,22,1st Year,"Tk 5,001–8,000",Family,4,5,3,3,3,5,3,4,3,4,37,3.7,High
+R667,Female,23,1st Year,"Above Tk 12,000",Family,3,3,3,4,2,3,4,4,4,2,32,3.2,Moderate
+R668,Female,21,1st Year,"Tk 3,000–5,000",Family,2,1,3,2,2,1,2,2,4,2,21,2.1,Low
+R669,Male,23,3rd Year,"Tk 5,001–8,000",Family,3,2,4,2,2,4,3,4,3,4,31,3.1,Moderate
+R670,Female,21,3rd Year,"Tk 3,000–5,000",Family + part-time job,5,3,1,4,3,3,3,3,3,2,30,3.0,Moderate
+R671,Female,19,3rd Year,"Tk 3,000–5,000",Family + part-time job,2,3,5,3,2,4,3,3,3,5,33,3.3,Moderate
+R672,Male,21,3rd Year,"Tk 5,001–8,000",Family,2,3,2,2,3,2,3,3,4,5,29,2.9,Moderate
+R673,Female,22,2nd Year,"Tk 3,000–5,000",Family,4,3,5,4,4,3,3,3,3,3,35,3.5,Moderate
+R674,Female,22,4th Year,"Tk 5,001–8,000",Family,3,3,5,3,2,2,4,4,5,2,33,3.3,Moderate
+R675,Female,20,3rd Year,"Above Tk 12,000",Family + part-time job,5,5,5,5,4,5,5,4,4,5,47,4.7,High
+R676,Female,22,2nd Year,"Tk 5,001–8,000",Family,2,3,3,4,1,3,5,4,3,1,29,2.9,Moderate
+R677,Female,19,4th Year,"Tk 5,001–8,000",Family,3,1,5,4,3,4,4,4,5,4,37,3.7,High
+R678,Male,19,1st Year,"Above Tk 12,000",Family,2,3,3,5,4,4,2,3,1,4,31,3.1,Moderate
+R679,Female,22,4th Year,"Tk 5,001–8,000",Scholarship,1,1,3,3,1,3,4,3,3,2,24,2.4,Moderate
+R680,Male,24,1st Year,"Below Tk 3,000",Family + part-time job,2,2,3,2,2,3,3,4,4,4,29,2.9,Moderate
+R681,Female,25,3rd Year,"Tk 3,000–5,000",Family,5,3,4,2,3,3,2,4,3,2,31,3.1,Moderate
+R682,Female,22,2nd Year,"Tk 3,000–5,000",Family,5,5,3,3,4,5,5,4,4,3,41,4.1,High
+R683,Female,21,2nd Year,"Tk 5,001–8,000",Family,5,3,4,3,2,5,4,4,5,4,39,3.9,High
+R684,Male,22,3rd Year,"Tk 3,000–5,000",Family,1,2,2,1,1,4,1,1,3,4,20,2.0,Low
+R685,Female,21,4th Year,"Tk 5,001–8,000",Family + part-time job,3,4,3,2,3,1,4,3,4,4,31,3.1,Moderate
+R686,Female,23,3rd Year,"Tk 5,001–8,000",Family + part-time job,5,4,3,5,3,3,3,4,2,4,36,3.6,Moderate
+R687,Male,19,3rd Year,"Below Tk 3,000",Family,3,3,3,1,2,4,4,3,3,4,30,3.0,Moderate
+R688,Female,18,3rd Year,"Above Tk 12,000",Part-time job,4,4,4,1,2,3,3,2,3,3,29,2.9,Moderate
+R689,Female,23,4th Year,"Tk 5,001–8,000",Family + part-time job,3,5,4,3,2,3,3,5,3,5,36,3.6,Moderate
+R690,Female,20,3rd Year,"Tk 5,001–8,000",Family,4,4,2,3,3,4,4,3,3,3,33,3.3,Moderate
+R691,Male,25,1st Year,"Below Tk 3,000",Family,3,3,2,4,2,4,3,2,4,1,28,2.8,Moderate
+R692,Female,21,3rd Year,"Below Tk 3,000",Part-time job,2,4,3,3,3,2,4,3,3,2,29,2.9,Moderate
+R693,Female,25,2nd Year,"Below Tk 3,000",Family + part-time job,3,3,3,3,1,3,4,3,3,3,29,2.9,Moderate
+R694,Male,20,1st Year,"Tk 5,001–8,000",Family,5,4,4,3,3,4,3,3,2,3,34,3.4,Moderate
+R695,Male,20,1st Year,"Tk 8,001–12,000",Family + part-time job,3,2,2,3,2,4,3,3,2,4,28,2.8,Moderate
+R696,Female,21,1st Year,"Tk 3,000–5,000",Family,2,2,5,3,2,2,4,3,2,2,27,2.7,Moderate
+R697,Female,21,3rd Year,"Tk 5,001–8,000",Scholarship,3,3,3,4,2,3,4,5,4,5,36,3.6,Moderate
+R698,Male,19,1st Year,"Tk 3,000–5,000",Family,3,2,3,3,1,3,3,3,3,3,27,2.7,Moderate
+R699,Female,23,1st Year,"Tk 8,001–12,000",Family,1,3,4,4,3,2,1,3,5,3,29,2.9,Moderate
+R700,Male,24,3rd Year,"Tk 3,000–5,000",Family,3,3,2,2,5,3,4,4,3,4,33,3.3,Moderate
+R701,Male,23,1st Year,"Tk 3,000–5,000",Family,3,2,2,1,1,2,3,3,4,1,22,2.2,Low
+R702,Female,20,1st Year,"Below Tk 3,000",Family,3,4,5,3,4,5,4,5,3,3,39,3.9,High
+R703,Female,20,1st Year,"Tk 5,001–8,000",Family + part-time job,2,1,1,1,1,4,3,3,1,1,18,1.8,Low
+R704,Male,23,3rd Year,"Tk 8,001–12,000",Family,5,5,5,2,4,4,5,5,4,2,41,4.1,High
+R705,Male,22,2nd Year,"Above Tk 12,000",Family,1,4,3,1,1,2,3,4,3,2,24,2.4,Moderate
+R706,Female,21,3rd Year,"Tk 3,000–5,000",Family,3,2,2,3,2,1,2,4,1,4,24,2.4,Moderate
+R707,Male,20,2nd Year,"Tk 5,001–8,000",Family,4,4,3,2,1,5,4,4,3,4,34,3.4,Moderate
+R708,Female,20,1st Year,"Tk 3,000–5,000",Family,5,3,3,4,1,4,4,4,4,5,37,3.7,High
+R709,Female,20,1st Year,"Tk 5,001–8,000",Family + part-time job,3,4,5,3,2,4,4,5,2,3,35,3.5,Moderate
+R710,Female,22,1st Year,"Tk 3,000–5,000",Part-time job,3,4,3,3,3,4,3,3,4,2,32,3.2,Moderate
+R711,Female,20,2nd Year,"Below Tk 3,000",Family + part-time job,2,2,1,4,2,3,4,4,2,2,26,2.6,Moderate
+R712,Male,19,3rd Year,"Above Tk 12,000",Family,3,2,2,4,1,3,3,3,2,2,25,2.5,Moderate
+R713,Prefer not to say,20,2nd Year,"Tk 3,000–5,000",Scholarship,4,4,3,2,5,3,4,5,5,3,38,3.8,High
+R714,Female,19,1st Year,"Below Tk 3,000",Family,3,4,4,3,2,3,3,4,3,3,32,3.2,Moderate
+R715,Female,22,1st Year,"Tk 3,000–5,000",Family,3,1,4,3,2,5,3,4,3,3,31,3.1,Moderate
+R716,Male,24,1st Year,"Tk 8,001–12,000",Family,4,3,3,4,3,3,4,4,4,5,37,3.7,High
+R717,Prefer not to say,23,2nd Year,"Tk 3,000–5,000",Family + part-time job,5,3,5,2,3,4,2,4,3,3,34,3.4,Moderate
+R718,Male,19,1st Year,"Tk 3,000–5,000",Family,4,2,3,1,1,1,2,3,1,4,22,2.2,Low
+R719,Female,23,4th Year,"Tk 5,001–8,000",Family + part-time job,5,5,5,4,4,5,3,5,4,5,45,4.5,High
+R720,Female,20,4th Year,"Tk 8,001–12,000",Scholarship,3,3,4,4,5,4,3,4,3,2,35,3.5,Moderate
+R721,Male,24,3rd Year,"Tk 3,000–5,000",Family,3,2,3,4,2,3,3,3,2,3,28,2.8,Moderate
+R722,Female,22,1st Year,"Tk 3,000–5,000",Family,2,4,2,1,3,2,3,3,2,1,23,2.3,Low
+R723,Male,24,2nd Year,"Tk 5,001–8,000",Family + part-time job,3,4,3,1,3,4,3,2,2,2,27,2.7,Moderate
+R724,Male,21,1st Year,"Tk 8,001–12,000",Part-time job,3,2,4,3,4,2,5,5,2,1,31,3.1,Moderate
+R725,Male,19,2nd Year,"Tk 8,001–12,000",Family,5,4,5,3,2,3,5,5,4,4,40,4.0,High
+R726,Female,22,2nd Year,"Tk 8,001–12,000",Scholarship,2,2,2,3,5,3,4,3,3,2,29,2.9,Moderate
+R727,Male,20,4th Year,"Above Tk 12,000",Family + part-time job,4,2,3,2,4,1,3,4,2,2,27,2.7,Moderate
+R728,Male,24,1st Year,"Below Tk 3,000",Family,4,3,2,3,3,1,4,3,2,2,27,2.7,Moderate
+R729,Male,18,4th Year,"Tk 3,000–5,000",Family,3,3,3,2,4,4,4,4,3,4,34,3.4,Moderate
+R730,Male,22,4th Year,"Below Tk 3,000",Family + part-time job,4,3,4,1,3,1,4,4,3,1,28,2.8,Moderate
+R731,Male,18,3rd Year,"Tk 5,001–8,000",Family,4,2,3,3,4,4,3,4,2,3,32,3.2,Moderate
+R732,Female,20,1st Year,"Tk 5,001–8,000",Family + part-time job,2,3,5,4,3,2,3,4,3,5,34,3.4,Moderate
+R733,Male,22,1st Year,"Above Tk 12,000",Family + part-time job,2,5,4,3,2,4,5,3,5,5,38,3.8,High
+R734,Male,21,2nd Year,"Tk 8,001–12,000",Part-time job,3,3,3,4,3,3,4,5,4,5,37,3.7,High
+R735,Female,19,1st Year,"Tk 3,000–5,000",Family,4,3,3,3,2,4,3,5,5,5,37,3.7,High
+R736,Female,23,1st Year,"Below Tk 3,000",Family + part-time job,5,5,4,3,1,3,5,4,4,5,39,3.9,High
+R737,Female,21,3rd Year,"Below Tk 3,000",Family,3,3,5,2,2,4,4,3,2,2,30,3.0,Moderate
+R738,Male,24,3rd Year,"Tk 3,000–5,000",Family + part-time job,5,3,2,3,3,3,4,4,4,2,33,3.3,Moderate
+R739,Female,23,1st Year,"Tk 3,000–5,000",Scholarship,2,3,4,5,3,5,4,5,2,3,36,3.6,Moderate
+R740,Male,21,3rd Year,"Above Tk 12,000",Family + part-time job,3,1,5,3,3,3,4,4,4,3,33,3.3,Moderate
+R741,Female,19,1st Year,"Above Tk 12,000",Family,5,3,4,2,3,4,4,4,3,4,36,3.6,Moderate
+R742,Female,22,3rd Year,"Tk 3,000–5,000",Family,4,1,4,2,3,1,3,4,3,3,28,2.8,Moderate
+R743,Female,20,3rd Year,"Above Tk 12,000",Family,1,3,4,3,4,4,5,2,3,5,34,3.4,Moderate
+R744,Male,23,2nd Year,"Above Tk 12,000",Part-time job,4,3,4,2,3,3,4,5,4,4,36,3.6,Moderate
+R745,Female,20,4th Year,"Tk 8,001–12,000",Family,3,3,3,2,2,4,4,2,2,3,28,2.8,Moderate
+R746,Female,20,3rd Year,"Tk 3,000–5,000",Family,4,3,2,3,3,3,3,3,3,2,29,2.9,Moderate
+R747,Female,23,4th Year,"Below Tk 3,000",Family,3,1,5,4,3,3,3,5,3,2,32,3.2,Moderate
+R748,Female,20,4th Year,"Tk 5,001–8,000",Other,3,2,3,4,2,4,2,3,3,4,30,3.0,Moderate
+R749,Male,23,3rd Year,"Tk 3,000–5,000",Family + part-time job,2,2,4,3,4,2,4,3,2,3,29,2.9,Moderate
+R750,Male,20,1st Year,"Tk 5,001–8,000",Family,4,5,4,3,2,5,3,4,3,3,36,3.6,Moderate
+R751,Female,20,3rd Year,"Tk 8,001–12,000",Family + part-time job,2,2,2,4,1,1,2,2,3,2,21,2.1,Low
+R752,Male,20,3rd Year,"Tk 5,001–8,000",Family,2,4,4,3,4,4,4,3,2,5,35,3.5,Moderate
+R753,Male,18,2nd Year,"Below Tk 3,000",Family,3,3,4,1,4,3,4,3,3,4,32,3.2,Moderate
+R754,Female,21,4th Year,"Tk 8,001–12,000",Family + part-time job,5,5,5,3,3,5,4,5,5,4,44,4.4,High
+R755,Female,23,3rd Year,"Tk 5,001–8,000",Family,3,4,4,3,4,4,2,3,3,3,33,3.3,Moderate
+R756,Male,18,1st Year,"Tk 5,001–8,000",Family,1,4,3,1,3,3,2,1,1,3,22,2.2,Low
+R757,Female,22,4th Year,"Below Tk 3,000",Part-time job,3,2,3,3,3,3,1,4,2,5,29,2.9,Moderate
+R758,Female,24,1st Year,"Tk 8,001–12,000",Family,2,4,4,3,2,5,4,3,2,3,32,3.2,Moderate
+R759,Female,22,3rd Year,"Below Tk 3,000",Family,4,5,3,3,4,5,4,4,3,2,37,3.7,High
+R760,Male,22,1st Year,"Tk 5,001–8,000",Family + part-time job,3,2,4,2,1,3,4,4,1,2,26,2.6,Moderate
+R761,Male,23,3rd Year,"Tk 3,000–5,000",Family,4,1,2,1,3,3,3,4,2,3,26,2.6,Moderate
+R762,Male,22,2nd Year,"Tk 5,001–8,000",Family,3,3,3,1,1,1,3,2,2,2,21,2.1,Low
+R763,Male,20,4th Year,"Below Tk 3,000",Part-time job,2,4,5,2,4,3,3,4,5,4,36,3.6,Moderate
+R764,Female,22,2nd Year,"Tk 5,001–8,000",Family,4,3,4,4,4,5,3,3,5,1,36,3.6,Moderate
+R765,Male,21,3rd Year,"Tk 8,001–12,000",Family + part-time job,2,3,2,2,3,3,3,3,3,5,29,2.9,Moderate
+R766,Female,20,4th Year,"Tk 5,001–8,000",Family,2,2,1,3,3,3,3,2,2,4,25,2.5,Moderate
+R767,Male,21,4th Year,"Below Tk 3,000",Family,2,2,4,2,1,4,3,2,5,2,27,2.7,Moderate
+R768,Female,22,1st Year,"Above Tk 12,000",Scholarship,3,4,4,3,3,2,3,3,4,4,33,3.3,Moderate
+R769,Female,19,4th Year,"Tk 5,001–8,000",Family,2,3,3,3,1,2,1,5,3,2,25,2.5,Moderate
+R770,Female,21,3rd Year,"Tk 3,000–5,000",Family,2,3,4,3,2,4,5,3,3,3,32,3.2,Moderate
+R771,Female,23,1st Year,"Tk 8,001–12,000",Family,3,3,4,3,3,1,3,5,1,3,29,2.9,Moderate
+R772,Female,21,4th Year,"Tk 8,001–12,000",Family,3,5,5,3,3,5,5,4,5,3,41,4.1,High
+R773,Female,18,3rd Year,"Tk 3,000–5,000",Family,3,2,5,4,3,2,4,4,4,3,34,3.4,Moderate
+R774,Male,22,2nd Year,"Tk 3,000–5,000",Family,3,4,2,5,3,4,4,4,3,5,37,3.7,High
+R775,Female,20,4th Year,"Below Tk 3,000",Family + part-time job,4,3,3,2,2,4,5,3,3,4,33,3.3,Moderate
+R776,Female,19,1st Year,"Below Tk 3,000",Family,3,4,4,1,4,3,4,4,3,2,32,3.2,Moderate
+R777,Female,21,4th Year,"Tk 5,001–8,000",Family + part-time job,5,2,5,5,4,5,4,5,5,5,45,4.5,High
+R778,Male,18,4th Year,"Tk 3,000–5,000",Family,1,2,5,2,4,4,2,2,3,2,27,2.7,Moderate
+R779,Male,19,3rd Year,"Tk 5,001–8,000",Family,1,2,3,2,2,1,1,2,2,2,18,1.8,Low
+R780,Male,20,3rd Year,"Tk 8,001–12,000",Family,3,4,1,4,2,1,3,4,3,4,29,2.9,Moderate
+R781,Male,18,1st Year,"Tk 5,001–8,000",Family,4,4,2,3,2,3,2,4,2,2,28,2.8,Moderate
+R782,Female,18,4th Year,"Tk 8,001–12,000",Scholarship,2,2,3,3,2,1,3,3,3,3,25,2.5,Moderate
+R783,Female,19,4th Year,"Tk 3,000–5,000",Family,5,4,5,5,4,4,4,4,4,4,43,4.3,High
+R784,Female,20,2nd Year,"Tk 3,000–5,000",Family + part-time job,5,4,5,5,5,5,2,5,4,4,44,4.4,High
+R785,Female,19,1st Year,"Tk 5,001–8,000",Part-time job,4,4,3,3,4,3,4,3,4,3,35,3.5,Moderate
+R786,Female,21,4th Year,"Tk 5,001–8,000",Family,4,5,4,4,3,4,4,5,3,5,41,4.1,High
+R787,Male,22,1st Year,"Below Tk 3,000",Family,4,4,5,3,2,5,5,3,4,4,39,3.9,High
+R788,Male,21,1st Year,"Above Tk 12,000",Family,4,3,3,3,2,2,3,4,2,1,27,2.7,Moderate
+R789,Female,19,2nd Year,"Tk 3,000–5,000",Family + part-time job,4,2,4,3,4,3,5,4,4,1,34,3.4,Moderate
+R790,Female,23,3rd Year,"Tk 5,001–8,000",Family + part-time job,3,5,4,1,3,4,4,3,3,3,33,3.3,Moderate
+R791,Male,19,4th Year,"Tk 3,000–5,000",Family,3,3,2,3,3,2,3,2,2,5,28,2.8,Moderate
+R792,Female,19,1st Year,"Tk 5,001–8,000",Family,4,4,4,3,3,5,4,4,4,3,38,3.8,High
+R793,Male,21,3rd Year,"Tk 8,001–12,000",Family,2,3,4,4,3,2,2,4,3,4,31,3.1,Moderate
+R794,Male,20,3rd Year,"Tk 8,001–12,000",Family,2,1,1,3,1,1,1,4,2,3,19,1.9,Low
+R795,Male,21,4th Year,"Tk 3,000–5,000",Family,5,2,5,3,3,2,3,4,3,4,34,3.4,Moderate
+R796,Female,21,2nd Year,"Tk 5,001–8,000",Part-time job,4,1,4,3,5,3,4,4,3,3,34,3.4,Moderate
+R797,Male,19,1st Year,"Tk 3,000–5,000",Family,3,3,5,3,3,2,3,3,4,2,31,3.1,Moderate
+R798,Male,23,3rd Year,"Tk 5,001–8,000",Family,3,2,3,3,1,1,3,3,1,3,23,2.3,Low
+R799,Female,22,4th Year,"Tk 5,001–8,000",Family,4,5,4,4,3,4,4,4,3,4,39,3.9,High
+R800,Female,20,3rd Year,"Tk 3,000–5,000",Family,2,1,3,3,3,3,3,4,4,3,29,2.9,Moderate
