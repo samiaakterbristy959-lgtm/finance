@@ -113,3 +113,44 @@ fig6 = px.bar(
     color_continuous_scale="Teal"
 )
 st.plotly_chart(fig6, use_container_width=True)
+# =====================================
+# GRAPH 7: Gender Distribution
+# =====================================
+
+st.markdown("---")
+st.subheader("Gender Distribution of Respondents")
+
+gender_data = filtered_df["Gender"].value_counts().reset_index()
+gender_data.columns = ["Gender", "Number of Respondents"]
+
+fig7 = px.bar(
+    gender_data,
+    x="Gender",
+    y="Number of Respondents",
+    color="Gender",
+    title="Gender Distribution of Respondents",
+    text="Number of Respondents"
+)
+
+st.plotly_chart(fig7, use_container_width=True)
+
+
+# =====================================
+# GRAPH 8: Age Distribution
+# =====================================
+
+st.markdown("---")
+st.subheader("Age Distribution of Respondents")
+
+fig8 = px.histogram(
+    filtered_df,
+    x="Age",
+    nbins=15,
+    title="Age Distribution of Respondents",
+    labels={
+        "Age": "Age",
+        "count": "Number of Respondents"
+    }
+)
+
+st.plotly_chart(fig8, use_container_width=True)
